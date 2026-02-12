@@ -1,0 +1,3640 @@
+﻿This planet has -- or rather had -- a problem, which was this: most of
+the people living on it were unhappy for pretty much of the time.  Many
+solutions were suggested for this problem, but most of these were
+largely concerned with the movements of small green pieces of paper,
+which is odd because on the whole it wasn't the small green pieces of
+paper that were unhappy.
+		-- Douglas Adams
+%
+This process can check if this value is zero, and if it is, it does
+something child-like.
+		-- Forbes Burkowski, Computer Science 454
+%
+This quote is taken from the Diamondback, the University of Maryland
+student newspaper, of Tuesday, 3/10/87.
+
+	One disadvantage of the Univac system is that it does not use
+	Unix, a recently developed program which translates from one
+	computer language to another and has a built-in editing system
+	which identifies errors in the original program.
+%
+This sentence contradicts itself -- no actually it doesn't.
+		-- Hofstadter
+%
+...  This striving for excellence extends into people's personal lives
+as well.  When '80s people buy something, they buy the best one, as
+determined by (1) price and (2) lack of availability.  Eighties people
+buy imported dental floss.  They buy gourmet baking soda.  If an '80s
+couple goes to a restaurant where they have made a reservation three
+weeks in advance, and they are informed that their table is available,
+they stalk out immediately, because they know it is not an excellent
+restaurant.  If it were, it would have an enormous crowd of
+excellence-oriented people like themselves waiting, their beepers going
+off like crickets in the night.  An excellent restaurant wouldn't have
+a table ready immediately for anybody below the rank of Liza Minnelli.
+		-- Dave Barry, "In Search of Excellence"
+%
+This will be a memorable month -- no matter how hard you try to forget it.
+%
+	Thompson, if he is to be believed, has sampled the entire
+rainbow of legal and illegal drugs in heroic efforts to feel better
+than he does.
+	As for the truth about his health: I have asked around about
+it.  I am told that he appears to be strong and rosy, and steadily
+sane.  But we will be doing what he wants us to do, I think, if we
+consider his exterior a sort of Dorian Gray facade.  Inwardly, he is
+being eaten alive by tinhorn politicians.
+	The disease is fatal.  There is no known cure.  The most we can
+do for the poor devil, it seems to me, is to name his disease in his
+honor.  From this moment on, let all those who feel that Americans can
+be as easily led to beauty as to ugliness, to truth as to public
+relations, to joy as to bitterness, be said to be suffering from Hunter
+Thompson's disease.  I don't have it this morning.  It comes and goes.
+This morning I don't have Hunter Thompson's disease.
+		-- Kurt Vonnegut Jr. on Dr. Hunter S. Thompson: Excerpt
+		   from "A Political Disease", Vonnegut's review of "Fear
+		   and Loathing: On the Campaign Trail '72"
+%
+Those of you who think you know everything are very annoying to those
+of us who do.
+%
+Those who can't write, write manuals.
+%
+Those who can, do.  Those who can't, simulate.
+%
+Those who do not do politics will be done in by politics.
+		-- French Proverb
+%
+Those who do not understand Unix are condemned to reinvent it, poorly.
+		-- Henry Spencer
+%
+Those who educate children well are more to be honored than parents,
+for these only gave life, those the art of living well.
+		-- Aristotle
+%
+Those who express random thoughts to legislative committees are often
+surprised and appalled to find themselves the instigators of law.
+		-- Mark B. Cohen
+%
+Those who in quarrels interpose, must often wipe a bloody nose.
+%
+Those who make peaceful revolution impossible
+will make violent revolution inevitable.
+		-- John F. Kennedy
+%
+Those who profess to favor freedom, and yet deprecate agitation, are
+men who want rain without thunder and lightning.  They want the ocean
+without the roar of its many waters.
+		-- Frederick Douglass
+%
+Three great scientific theories of the structure of the universe are
+the molecular, the corpuscular and the atomic.  A fourth affirms, with
+Haeckel, the condensation or precipitation of matter from ether --
+whose existence is proved by the condensation or precipitation ...  A
+fifth theory is held by idiots, but it is doubtful if they know any
+more about the matter than the others.
+		-- Ambrose Bierce, "The Devil's Dictionary"
+%
+Time flies like an arrow
+Fruit flies like a banana
+%
+Time flies like an arrow, but fruit flies like a banana.
+%
+Time is an illusion; lunchtime, doubly so.
+		-- Ford Prefect
+%
+Time is nature's way of making sure that everything doesn't happen at
+once.
+%
+'Tis the dream of each programmer,
+Before his life is done,
+To write three lines of APL,
+And make the damn things run.
+%
+		(to "The Caissons Go Rolling Along")
+Scratch the disks, dump the core, Shut it down, pull the plug
+Roll the tapes across the floor, Give the core an extra tug
+And the system is going to crash.  And the system is going to crash.
+Teletypes smashed to bits.  Mem'ry cards, one and all,
+Give the scopes some nasty hits Toss out halfway down the hall
+And the system is going to crash.  And the system is going to crash.
+And we've also found Just flip one switch
+When you turn the power down, And the lights will cease to twitch
+You turn the disk readers into trash.  And the tape drives will crumble
+						in a flash.
+Oh, it's so much fun, When the CPU
+Now the CPU won't run Can print nothing out but "foo,"
+And the system is going to crash.  The system is going to crash.
+%
+	To A Quick Young Fox:
+Why jog exquisite bulk, fond crazy vamp,
+Daft buxom jonquil, zephyr's gawky vice?
+Guy fed by work, quiz Jove's xanthic lamp --
+Zow!  Qualms by deja vu gyp fox-kin thrice.
+		-- Lazy Dog
+%
+To be intoxicated is to feel sophisticated but not be able to say it.
+%
+To be is to do.
+		-- I. Kant
+To do is to be.
+		-- A. Sartre
+Yabba-Dabba-Doo!
+		-- F. Flintstone
+%
+"To be responsive at this time, though I will simply say, and therefore
+this is a repeat of what I said previously, that which I am unable to
+offer in response is based on information available to make no such
+statement."
+%
+To be sure of hitting the target, shoot first and, whatever you hit,
+call it the target.
+%
+To err is human, to forgive is Not Company Policy.
+%
+To err is human, to forgive, beyond the scope of the Operating System.
+%
+To err is human, to moo bovine.
+%
+To every Ph.D.  there is an equal and opposite Ph.D.
+		-- B. Duggan
+%
+To generalize is to be an idiot.
+		-- William Blake
+%
+To get something done, a committee should consist of no more than three
+men, two of them absent.
+%
+To invent, you need a good imagination and a pile of junk.
+		-- Thomas Edison
+%
+To iterate is human, to recurse, divine.
+		-- Robert Heller
+%
+To the best of my recollection, Senator, I can't recall.
+%
+To the systems programmer, users and applications serve only to provide
+a test load.
+%
+To those accustomed to the precise, structured methods of conventional
+system development, exploratory development techniques may seem messy,
+inelegant, and unsatisfying.  But it's a question of congruence:
+precision and flexibility may be just as dysfunctional in novel,
+uncertain situations as sloppiness and vacillation are in familiar,
+well-defined ones.  Those who admire the massive, rigid bone structures
+of dinosaurs should remember that jellyfish still enjoy their very
+secure ecological niche.
+		-- Beau Sheil, "Power Tools for Programmers"
+%
+To understand this important story, you have to understand how the
+telephone company works.  Your telephone is connected to a local
+computer, which is in turn connected to a regional computer, which is
+in turn connected to a loudspeaker the size of a garbage truck on the
+lawn of Edna A. Bargewater of Lawrence, Kan.
+
+Whenever you talk on the phone, your local computer listens in.  If it
+suspects you're going to discuss an intimate topic, it notifies the
+computer above it, which listens in and decides whether to alert the
+one above it, until finally, if you really humiliate yourself, maybe
+break down in tears and tell your closest friend about a sordid
+incident from your past involving a seedy motel, a neighbor's spouse,
+an entire religious order, a garden hose and six quarts of tapioca
+pudding, the top computer feeds your conversation into Edna's
+loudspeaker, and she and her friends come out on the porch to listen
+and drink gin and laugh themselves silly.
+		-- Dave Barry, "Won't It Be Just Great Owning Our Own
+		   Phones?"
+%
+To vacillate or not to vacillate, that is the question ...  or is it?
+%
+To YOU I'm an atheist; to God, I'm the Loyal Opposition.
+		-- Woody Allen
+%
+Today is a good day to bribe a high-ranking public official.
+%
+Today is National Existential Ennui Awareness Day.
+%
+Today is the first day of the rest of the mess.
+%
+Today is the first day of the rest of your lossage.
+%
+Today is the tomorrow you worried about yesterday.
+%
+Today's scientific question is: What in the world is electricity?
+
+And where does it go after it leaves the toaster?
+		-- Dave Barry, "What is Electricity?"
+%
+Today's thrilling story has been brought to you by Mushies, the great new
+cereal that gets soggy even without milk or cream.  Join us soon for more
+spectacular adventure starring ...  Tippy, the Wonder Dog!
+		-- Bob & Ray
+%
+Today, of course, it is considered very poor taste to use the F-word
+except in major motion pictures.
+		-- Dave Barry, "$#$%#^%!^%&@%@!"
+%
+Toilet Toup'ee, n.:
+	Any shag carpet that causes the lid to become top-heavy, thus
+	creating endless annoyance to male users.
+		-- Rich Hall, "Sniglets"
+%
+Tomorrow will be canceled due to lack of interest.
+%
+Tonight's the night: Sleep in a eucalyptus tree.
+%
+Too clever is dumb.
+		-- Ogden Nash
+%
+Too much of a good thing is WONDERFUL.
+		-- Mae West
+%
+Too much of everything is just enough.
+		-- Bob Wier
+%
+Too often I find that the volume of paper expands to fill the available
+briefcases.
+		-- Governor Jerry Brown
+%
+Top scientists agree that with the present rate of consumption, the
+earth's supply of gravity will be exhausted before the 24th century.
+As man struggles to discover cheaper alternatives, we need your help.
+Please...
+
+			CONSERVE GRAVITY
+
+Follow these simple suggestions:
+
+(1) Walk with a light step.  Carry helium balloons if possible.
+(2) Use tape, magnets, or glue instead of paperweights.
+(3) Give up skiing and skydiving for more horizontal sports like
+     curling.
+(4) Avoid showers ...  take baths instead.
+(5) Don't hang all your clothes in the closet ...  Keep them in one big
+     pile.
+(6) Stop flipping pancakes
+%
+Travel important today; Internal Revenue men arrive tomorrow.
+%
+Troubled day for virgins over 16 who are beautiful and wealthy and live
+in eucalyptus trees.
+%
+Truly great madness can not be achieved without significant intelligence.
+		-- Henrik Tikkanen
+%
+Truth is the most valuable thing we have -- so let us economize it.
+		-- Mark Twain
+%
+Truth will be out this morning.  (Which may really mess things up.)
+%
+Truthful, adj.:
+	Dumb and illiterate.
+		-- Ambrose Bierce, "The Devil's Dictionary"
+%
+Try not to have a good time ...  This is supposed to be educational.
+		-- Charles Schulz
+%
+Try to be the best of whatever you are, even if what you are is no good.
+%
+Try to find the real tense of the report you are reading: Was it done,
+is it being done, or is something to be done?  Reports are now written
+in four tenses: past tense, present tense, future tense, and
+pretense.  Watch for novel uses of CONGRAM (CONtractor GRAMmer),
+defined by the imperfect past, the insufficient present, and the
+absolutely perfect future.
+		-- Amrom Katz
+%
+Try to get all of your posthumous medals in advance.
+%
+Trying to be happy is like trying to build a machine for which the only
+specification is that it should run noiselessly.
+%
+Trying to define yourself is like trying to bite your own teeth.
+		-- Alan Watts
+%
+Trying to establish voice contact ...  please ____yell into keyboard.
+%
+Turnaucka's Law:
+	The attention span of a computer is only as long as its
+	electrical cord.
+%
+Tussman's Law:
+	Nothing is as inevitable as a mistake whose time has come.
+%
+TV is chewing gum for the eyes.
+		-- Frank Lloyd Wright
+%
+'Twas midnight, and the UNIX hacks
+Did gyre and gimble in their cave
+All mimsy was the CS-VAX
+And Cory raths outgrabe.
+
+"Beware the software rot, my son!
+The faults that bite, the jobs that thrash!
+Beware the broken pipe, and shun
+The frumious system crash!"
+%
+		'Twas the Night before Crisis
+
+'Twas the night before crisis, and all through the house,
+	Not a program was working not even a browse.
+The programmers were wrung out too mindless to care,
+	Knowing chances of cutover hadn't a prayer.
+The users were nestled all snug in their beds,
+	While visions of inquiries danced in their heads.
+When out in the lobby there arose such a clatter,
+	I sprang from my tube to see what was the matter.
+And what to my wondering eyes should appear,
+	But a Super Programmer, oblivious to fear.
+More rapid than eagles, his programs they came,
+	And he whistled and shouted and called them by name;
+On Update!  On Add!  On Inquiry!  On Delete!
+	On Batch Jobs!  On Closing!  On Functions Complete!
+His eyes were glazed over, his fingers were lean,
+	From Weekends and nights in front of a screen.
+A wink of his eye, and a twist of his head,
+	Soon gave me to know I had nothing to dread...
+%
+'Twas the nocturnal segment of the diurnal period
+   preceding the annual Yuletide celebration, And
+   throughout our place of residence,
+Kinetic activity was not in evidence among the
+   possessors of this potential, including that
+   species of domestic rodent known as Mus musculus.
+Hosiery was meticulously suspended from the forward
+   edge of the woodburning caloric apparatus,
+Pursuant to our anticipatory pleasure regarding an
+   imminent visitation from an eccentric
+   philanthropist among whose folkloric appelations
+   is the honorific title of St. Nicklaus ...
+%
+Twenty Percent of Zero is Better than Nothing.
+		-- Walt Kelly
+%
+Two can Live as Cheaply as One for Half as Long.
+		-- Howard Kandel
+%
+Two men came before Nasrudin when he was magistrate.  The first man
+said, "This man has bitten my ear -- I demand compensation." The
+second man said, "He bit it himself." Nasrudin withdrew to his
+chambers, and spent an hour trying to bite his own ear.  He succeeded
+only in falling over and bruising his forehead.  Returning to the
+courtroom, Nasrudin pronounced, "Examine the man whose ear was bitten.
+If his forehead is bruised, he did it himself and the case is
+dismissed.  If his forehead is not bruised, the other man did it and
+must pay three silver pieces."
+%
+Two percent of zero is almost nothing.
+%
+Two sure ways to tell a sexy male; the first is, he has a bad memory.
+I forget the second.
+%
+Two wrongs don't make a right, but three lefts do.
+%
+U: There's a U -- a Unicorn!
+	Run right up and rub its horn.
+	Look at all those points you're losing!
+	UMBER HULKS are so confusing.
+		-- The Roguelet's ABC
+%
+"Ubi non accusator, ibi non judex."
+
+(Where there is no police, there is no speed limit.)
+		-- Roman Law, trans.  Petr Beckmann (1971)
+%
+UFO's are for real: the Air Force doesn't exist.
+%
+"Uncle Cosmo ...  why do they call this a word processor?"
+
+"It's simple, Skyler ...  you've seen what food processors do to food,
+right?"
+		-- MacNelley, "Shoe"
+%
+Uncle Ed's Rule of Thumb:
+	Never use your thumb for a rule.  You'll either hit it with a
+	hammer or get a splinter in it.
+%
+Under a government which imprisons any unjustly, the true place for a
+just man is also a prison.
+		-- Henry David Thoreau
+%
+Under a government which imprisons any unjustly, the true place for a
+just man is also in prison.
+		-- Henry David Thoreau
+%
+Under deadline pressure for the next week.  If you want something, it
+can wait.  Unless it's blind screaming paroxysmally hedonistic ...
+%
+Underlying Principle of Socio-Genetics:
+	Superiority is recessive.
+%
+Unfair animal names:
+
+-- tsetse fly -- bullhead
+-- booby -- duck-billed platypus
+-- sapsucker -- Clarence
+		-- Gary Larson
+%
+United Nations, New York, December 25.  The peace and joy of the
+Christmas season was marred by a proclamation of a general strike of
+all the military forces of the world.  Panic reigns in the hearts of
+all the patriots of every persuasion.
+
+Meanwhile, fears of universal disaster sank to an all-time low over the
+world.
+		-- Isaac Asimov
+%
+Universe, n.:
+	The problem.
+%
+University, n.:
+	Like a software house, except the software's free, and it's
+	usable, and it works, and if it breaks they'll quickly tell
+	you how to fix it, and ...
+%
+unix soit qui mal y pense
+%
+UNIX was half a billion (500000000) seconds old on
+Tue Nov 5 00:53:20 1985 GMT (measuring since the time(2) epoch).
+		-- Andy Tannenbaum
+%
+Unnamed Law:
+	If it happens, it must be possible.
+%
+Unquestionably, there is progress.  The average American now pays out
+twice as much in taxes as he formerly got in wages.
+		-- H. L. Mencken
+%
+Usage: fortune -P [] -a [xsz] [Q: [file]] [rKe9] -v6[+] dataspec ...  inputdir
+%
+User n.:
+	A programmer who will believe anything you tell him.
+%
+USER, n.:
+	The word computer professionals use when they mean "idiot."
+		-- Dave Barry, "Claw Your Way to the Top"
+%
+Using TSO is like kicking a dead whale down the beach.
+		-- S. C. Johnson
+%
+Utility is when you have one telephone, luxury is when you have two,
+opulence is when you have three -- and paradise is when you have none.
+		-- Doug Larson
+%
+Vail's Second Axiom:
+	The amount of work to be done increases in proportion to the
+	amount of work already completed.
+%
+Valerie: Aww, Tom, you're going maudlin on me ...
+Tom: I reserve the right to wax maudlin as I wane eloquent ...
+		-- Tom Chapin
+%
+Van Roy's Law:
+	An unbreakable toy is useful for breaking other toys.
+%
+Vanilla, adj.:
+	Ordinary flavor, standard.  See FLAVOR.  When used of food,
+very often does not mean that the food is flavored with vanilla
+extract!  For example, "vanilla-flavored won ton soup" (or simply
+"vanilla won ton soup") means ordinary won ton soup, as opposed to hot
+and sour won ton soup.
+%
+Velilind's Laws of Experimentation:
+	(1) If reproducibility may be a problem, conduct the test only
+	    once.
+	(2) If a straight line fit is required, obtain only two data
+	    points.
+%
+Veni, Vidi, Visa.
+%
+	"Verily and forsooth," replied Goodgulf darkly.  "In the past
+year strange and fearful wonders I have seen.  Fields sown with barley
+reap crabgrass and fungus, and even small gardens reject their
+artichoke hearts.  There has been a hot day in December and a blue
+moon.  Calendars are made with a month of Sundays and a blue-ribbon
+Holstein bore alive two insurance salesmen.  The earth splits and the
+entrails of a goat were found tied in square knots.  The face of the
+sun blackens and the skies have rained down soggy potato chips."
+
+	"But what do all these things mean?" gasped Frito.
+
+	"Beats me," said Goodgulf with a shrug, "but I thought it made
+good copy."
+		-- Harvard Lampoon, "Bored of the Rings"
+%
+Very few profundities can be expressed in less than 80 characters.
+%
+Vila: "I think I have just made the biggest mistake of my life."
+Orac: "It is unlikely.  I would predict there are far greater mistakes
+      waiting to be made by someone with your obvious talent for it."
+%
+Violence is the last refuge of the incompetent.
+		-- Salvor Hardin
+%
+Virginia law forbids bathtubs in the house; tubs must be kept in the
+yard.
+%
+VIRGO (Aug 23 - Sept 22)
+	Learn something new today, like how to spell or how to count to
+	ten without using your fingers.  Be careful dressing this
+	morning.  You may be hit by a car later in the day and you
+	wouldn't want to be taken to the doctor's office in some of
+	that old underwear you own.
+%
+VIRGO (Aug 23 - Sept 22)
+	You are the logical type and hate disorder.  This nitpicking is
+	sickening to your friends.  You are cold and unemotional and
+	sometimes fall asleep while making love.  Virgos make good bus
+	drivers.
+%
+"Virtual" means never knowing where your next byte is coming from.
+%
+Virtue is its own punishment.
+%
+Vital papers will demonstrate their vitality by spontaneously moving
+from where you left them to where you can't find them.
+%
+Vitamin C deficiency is apauling.
+%
+VMS is like a nightmare about RSX-11M.
+%
+Vote anarchist.
+%
+Vote for ME -- I'm well-tapered, half-cocked, ill-conceived and
+TAX-DEFERRED!
+%
+VYARZERZOMANIMORORSEZASSEZANSERAREORSES?
+%
+
+ *** System shutdown message from root ***
+
+System going down in 60 seconds
+
+
+%
+"Wagner's music is better than it sounds."
+		-- Mark Twain
+%
+Waiter: "Tea or coffee, gentlemen?"
+1st customer: "I'll have tea."
+2nd customer: "Me, too -- and be sure the glass is clean!"
+	(Waiter exits, returns)
+Waiter: "Two teas.  Which one asked for the clean glass?"
+%
+Walk softly and carry a megawatt laser.
+%
+War hath no fury like a non-combatant.
+		-- Charles Edward Montague
+%
+War is peace.  Freedom is slavery.  Ketchup is a vegetable.
+%
+		WARNING TO ALL PERSONNEL:
+
+Firings will continue until morale improves.
+%
+WARNING:
+	Reading this fortune can affect the dimensionality of your
+	mind, change the curvature of your spine, cause the growth
+	of hair on your palms, and make a difference in the outcome
+	of your favorite war.
+%
+Warning: Listening to WXRT on April Fools' Day is not recommended for
+those who are slightly disoriented the first few hours after waking
+up.
+		-- Chicago Reader 4/22/83
+%
+Warp 7 -- It's a law we can live with.
+%
+Washington [D.C.] is a city of Southern efficiency and Northern charm.
+		-- John F. Kennedy
+%
+Waste not, get your budget cut next year.
+%
+Wasting time is an important part of living.
+%
+Watson's Law:
+	The reliability of machinery is inversely proportional to the
+	number and significance of any persons watching it.
+%
+We are all agreed that your theory is crazy.  The question which
+divides us is whether it is crazy enough to have a chance of being
+correct.  My own feeling is that it is not crazy enough.
+		-- Niels Bohr
+%
+We are all in the gutter, but some of us are looking at the stars.
+		-- Oscar Wilde
+%
+We are all worms.  But I do believe I am a glowworm.
+		-- Winston Churchill
+%
+We ARE as gods and might as well get good at it.
+		-- Whole Earth Catalog
+%
+We are confronted with insurmountable opportunities.
+		-- Walt Kelly, "Pogo"
+%
+We are going to give a little something, a few little years more, to
+socialism, because socialism is defunct.  It dies all by itself.  The
+bad thing is that socialism, being a victim of its ...  Did I say
+socialism?
+		-- Fidel Castro
+%
+We are on the verge: Today our program proved Fermat's next-to-last
+theorem.
+		-- Epigrams in Programming, ACM SIGPLAN Sept.  1982
+%
+We are upping our standards ...  so up yours.
+		-- Pat Paulsen for President, 1988.
+%
+We can defeat gravity.  The problem is the paperwork involved.
+%
+We can predict everything, except the future.
+%
+We cannot put the face of a person on a stamp unless said person is
+deceased.  My suggestion, therefore, is that you drop dead.
+		-- James E. Day, Postmaster General
+%
+We demand rigidly defined areas of doubt and uncertainty!
+		-- Vroomfondel
+%
+"We don't care.  We don't have to.  We're the Phone Company."
+%
+We don't know who discovered water, but we're certain it wasn't a
+fish.
+%
+We don't understand the software, and sometimes we don't understand the
+hardware, but we can *___see* the blinking lights!
+%
+We gave you an atomic bomb, what do you want, mermaids?
+		-- I. I. Rabi to the Atomic Energy Commission
+%
+We had it tough ...  I had to get up at 9 o'clock at night, half an
+hour before I went to bed, eat a lump of dry poison, work 29 hours down
+mill, and when we came home our Dad would kill us, and dance about on
+our grave singing Hallelujah ...
+		-- Monty Python
+%
+We have met the enemy, and he is us.
+		-- Walt Kelly
+%
+We have only two things to worry about: That things will never get
+back to normal, and that they already have.
+%
+We have reason to believe that man first walked upright to free his
+hands for masturbation.
+		-- Lily Tomlin
+%
+We have the flu.  I don't know if this particular strain has an
+official name, but if it does, it must be something like "Martian Death
+Flu".  You may have had it yourself.  The main symptom is that you wish
+you had another setting on your electric blanket, up past "HIGH", that
+said "ELECTROCUTION".
+
+Another symptom is that you cease brushing your teeth, because (a) your
+teeth hurt, and (b) you lack the strength.  Midway through the brushing
+process, you'd have to lie down in front of the sink to rest for a
+couple of hours, and rivulets of toothpaste foam would dribble sideways
+out of your mouth, eventually hardening into crusty little toothpaste
+stalagmites that would bond your head permanently to the bathroom
+floor, which is how the police would find you.
+
+You know the kind of flu I'm talking about.
+		-- Dave Barry, "Molecular Homicide"
+%
+We may hope that machines will eventually compete with men in all
+purely intellectual fields.  But which are the best ones to start
+with?  Many people think that a very abstract activity, like the
+playing of chess, would be best.  It can also be maintained that it is
+best to provide the machine with the best sense organs that money can
+buy, and then teach it to understand and speak English.
+		-- Alan M. Turing
+%
+We may not return the affection of those who like us, but we always
+respect their good judgment.
+%
+We must remember the First Amendment which protects any shrill jackass
+no matter how self-seeking.
+		-- F. G. Withington
+%
+We ought to be very grateful that we have tools.  Millions of years ago
+people did not have them, and home projects were extremely difficult.
+For example, when a primitive person wanted to put up paneling, he had
+to drive the little paneling nails into the cave wall with his bare
+fist, so generally the paneling wound up getting spattered with
+primitive blood, which isn't really all that bad when you consider how
+ugly paneling is to begin with.
+		-- Dave Barry, "The Taming of the Screw"
+%
+We really don't have any enemies.  It's just that some of our best
+friends are trying to kill us.
+%
+	We were young and our happiness dazzled us with its strength.
+But there was also a terrible betrayal that lay within me like a Merle
+Haggard song at a French restaurant.  ...
+	I could not tell the girl about the woman of the tollway, of
+her milk white BMW and her Jordache smile.  There had been a fight.  I
+had punched her boyfriend, who fought the mechanical bulls.  Everyone
+told him, "You ride the bull, senor.  You do not fight it." But he was
+lean and tough like a bad rib-eye and he fought the bull.  And then he
+fought me.  And when we finished there were no winners, just men doing
+what men must do.  ...
+	"Stop the car," the girl said.  There was a look of terrible
+sadness in her eyes.  She knew about the woman of the tollway.  I knew
+not how.  I started to speak, but she raised an arm and spoke with a
+quiet and peace I will never forget.
+	"I do not ask for whom's the tollway belle," she said, "the
+tollway belle's for thee."
+	The next morning our youth was a memory, and our happiness was
+a lie.  Life is like a bad margarita with good tequila, I thought as I
+poured whiskey onto my granola and faced a new day.
+		-- Peter Applebome, International Imitation Hemingway
+		   Competition
+%
+We will have solar energy as soon as the utility companies solve one
+technical problem -- how to run a sunbeam through a meter.
+%
+we will invent new lullabies, new songs, new acts of love,
+we will cry over things we used to laugh &
+our new wisdom will bring tears to eyes of gentile
+creatures from other planets who were afraid of us till then &
+in the end a summer with wild winds &
+new friends will be.
+%
+We wish you a Hare Krishna
+We wish you a Hare Krishna
+We wish you a Hare Krishna
+And a Sun Myung Moon!
+		-- Maxwell Smart
+%
+We'll cross out that bridge when we come back to it later.
+%
+We're deep into the holiday gift-giving season, as you can tell from
+the fact that everywhere you look, you see jolly old St. Nick urging
+you to purchase things, to the point where you want to slug him right
+in his bowl full of jelly.
+		-- Dave Barry, "Simple, Homespun Gifts"
+%
+We're only in it for the volume.
+		-- Black Sabbath
+%
+We've sent a man to the moon, and that's 29,000 miles away.  The center
+of the Earth is only 4,000 miles away.  You could drive that in a week,
+but for some reason nobody's ever done it.
+		-- Andy Rooney
+%
+Weiler's Law:
+	Nothing is impossible for the man who doesn't have to do it
+	himself.
+%
+Weinberg's First Law:
+	Progress is made on alternate Fridays.
+%
+Weinberg's Principle:
+	An expert is a person who avoids the small errors while
+	sweeping on to the grand fallacy.
+%
+Weinberg's Second Law:
+	If builders built buildings the way programmers wrote programs,
+	then the first woodpecker that came along would destroy civilization.
+%
+Weiner's Law of Libraries:
+	There are no answers, only cross references.
+%
+Welcome thy neighbor into thy fallout shelter.  He'll come in handy if
+you run out of food.
+		-- Dean McLaughlin.
+%
+Well, here it is, 1983, so it won't be long before you start reading a
+lot of boring stories about people like Vance Hartke.  Hartke is a
+governor or mayor or something from one of the flatter states, and the
+reason you'll be reading about him is that he's one of the 50 top
+contenders for the 1984 Democratic presidential nomination.  These men
+will spend the next 18 months going around the country engaging in the
+most degrading activities imaginable, such as wearing idiot hats and
+appearing on "Meet the Press".  "Meet the Press" is one of those Sunday
+morning public interest shows that the public is not the least bit
+interested in.  It features a panel of reporters who ask questions of a
+guest politician, who wins an Amana home freezer if he can get through
+the entire show without answering a single question ...
+		-- Dave Barry, "On Presidential Politics"
+%
+Well, I would -- if they realized that we -- again if -- if we led them
+back to that stalemate only because our retaliatory power, our seconds,
+or strike at them after our first strike, would be so destructive they
+they couldn't afford it, that would hold them off.
+		-- President Ronald Reagan, on the MX missile
+%
+Well, if you can't believe what you read in a comic book, what *___can*
+you believe?!
+		-- Bullwinkle J. Moose [Jay Ward]
+%
+Well, my terminal's locked up, and I ain't got any Mail,
+	And I can't recall the last time that my program didn't fail;
+I've got stacks in my structs, I've got arrays in my queues,
+	I've got the : Segmentation violation -- Core dumped blues.
+
+If you think that it's nice that you get what you C,
+	Then go : illogical statement with your whole family,
+'Cause the Supreme Court ain't the only place with : Bus error views.
+	I've got the : Segmentation violation -- Core dumped blues.
+
+On a PDP-11, life should be a breeze,
+	But with VAXen in the house even magnetic tapes would freeze.
+Now you might think that unlike VAXen I'd know who I abuse,
+	I've got the : Segmentation violation -- Core dumped blues.
+		-- Core Dumped Blues
+%
+"Well, that was a piece of cake, eh K-9?"
+
+"Piece of cake, Master?  Radial slice of baked confection ...
+coefficient of relevance to Key of Time: zero."
+		-- Dr. Who
+%
+"Well," Brahma said, "even after ten thousand explanations, a fool is
+no wiser, but an intelligent man requires only two thousand five
+hundred."
+		-- The Mahabharata.
+%
+Westheimer's Discovery:
+	A couple of months in the laboratory can frequently save a
+	couple of hours in the library.
+%
+Wethern's Law:
+	Assumption is the mother of all screw-ups.
+%
+"What are we going to do?"
+
+"Me, I'm examining the major Western religions.  I'm looking for
+something that's soft on morality, generous with holidays, and has a
+short initiation period."
+%
+"What are you doing?"
+
+"Examining the world's major religions.  I'm looking for something
+that's light on morals, has lots of holidays, and with a short
+initiation period."
+%
+What color is a chameleon on a mirror?
+%
+	"What do you give a man who has everything?" the pretty
+teenager asked her mother.
+	"Encouragement, dear," she replied.
+%
+What does "it" mean in the sentence "What time is it?"?
+%
+What does it mean if there is no fortune for you?
+%
+What garlic is to food, insanity is to art.
+%
+What garlic is to salad, insanity is to art.
+%
+"What George Washington did for us was to throw out the British, so
+that we wouldn't have a fat, insensitive government running our
+country.  Nice try anyway, George."
+		-- D.J.  on KSFO/KYA
+%
+What good is a ticket to the good life, if you can't find the
+entrance?
+%
+What good is having someone who can walk on water if you don't follow
+in his footsteps?
+%
+What I do, first thing [in the morning], is I hop into the shower
+stall.  Then I hop right back out, because when I hopped in I landed
+barefoot right on top of See Threepio, a little plastic robot character
+from "Star Wars" whom my son, Robert, likes to pull the legs off of
+while he showers.  Then I hop right back into the stall because our
+dog, Earnest, who has been alone in the basement all night building up
+powerful dog emotions, has come bounding and quivering into the
+bathroom and wants to greet me with 60 or 70 thousand playful nips, any
+one of which -- bear in mind that I am naked and, without my contact
+lenses, essentially blind -- could result in the kind of injury where
+you have to learn a whole new part if you want to sing the "Messiah",
+if you get my drift.  Then I hop right back out, because Robert, with
+that uncanny sixth sense some children have -- you cannot teach it;
+they either have it or they don't -- has chosen exactly that moment to
+flush one of the toilets.  Perhaps several of them.
+		-- Dave Barry, "Saving Face"
+%
+What I tell you three times is true.
+		-- Lewis Carroll
+%
+"What I think is that the F-word is basically just a convenient nasty-
+sounding word that we tend to use when we would really like to come up
+with a terrifically witty insult, the kind Winston Churchill always
+came up with when enormous women asked him stupid questions at
+parties.
+		-- Dave Barry, "$#$%#^%!^%&@%@!"
+%
+What I want is all of the power and none of the responsibility.
+%
+What I've done, of course, is total garbage.
+		-- R. Willard, Pure Math 430a
+%
+What if everything is an illusion and nothing exists?  In that case, I
+definitely overpaid for my carpet.
+		-- Woody Allen, "Without Feathers"
+%
+What if nothing exists and we're all in somebody's dream?  Or what's
+worse, what if only that fat guy in the third row exists?
+		-- Woody Allen, "Without Feathers"
+%
+What is a magician but a practising theorist?
+		-- Obi-Wan Kenobi
+%
+What is mind?  No matter.
+What is matter?  Never mind.
+		-- Thomas Hewitt Key, 1799-1875
+%
+What is the difference between a Turing machine and the modern
+computer?  It's the same as that between Hillary's ascent of Everest
+and the establishment of a Hilton on its peak.
+%
+"What is the Nature of God?"
+
+    CLICK...CLICK...WHIRRR...CLICK...=BEEP!=
+    1 QT. SOUR CREAM
+    1 TSP.  SAUERKRAUT
+    1/2 CUT CHIVES.
+    STIR AND SPRINKLE WITH BACON BITS.
+
+"I've just GOT to start labeling my software..."
+		-- Bloom County
+%
+What is the robbing of a bank compared to the FOUNDING of a bank?
+		-- Bertolt Brecht
+%
+What is wanted is not the will to believe, but the will to find out,
+which is the exact opposite.
+		-- Bertrand Russell, "Skeptical_Essays", 1928
+%
+What is worth doing is worth the trouble of asking somebody to do.
+%
+What makes the universe so hard to comprehend is that there's nothing
+to compare it with.
+%
+What publishers are looking for these days isn't radical feminism.
+It's corporate feminism -- a brand of feminism designed to sell books
+and magazines, three-piece suits, airline tickets, Scotch, cigarettes
+and, most important, corporate America's message, which runs: "Yes,
+women were discriminated against in the past, but that unfortunate
+mistake has been remedied; now every woman can attain wealth, prestige
+and power by dint of individual rather than collective effort."
+		-- Susan Gordon
+%
+What sane person could live in this world and not be crazy?
+		-- Ursula K. LeGuin
+%
+What the hell, go ahead and put all your eggs in one basket.
+%
+What the large print giveth, the small print taketh away.
+%
+What the world *really* needs is a good Automatic Bicycle Sharpener.
+%
+What this country needs is a dime that will buy a good five-cent
+bagel.
+%
+What this country needs is a dime that will buy a good five-cent bagel.
+%
+What this country needs is a good five cent ANYTHING!
+%
+What this country needs is a good five cent microcomputer.
+%
+What this country needs is a good five cent nickel.
+%
+What this country needs is a good five dollar plasma weapon.
+%
+What this world needs is a good five-dollar plasma weapon.
+%
+What use is magic if it can't save a unicorn?
+		-- Peter S. Beagle, "The Last Unicorn"
+%
+What we need in this country, instead of Daylight Savings Time, which
+nobody really understands anyway, is a new concept called Weekday
+Morning Time, whereby at 7 a.m.  every weekday we go into a space-
+launch-style "hold" for two to three hours, during which it just
+remains 7 a.m.  This way we could all wake up via a civilized gradual
+process of stretching and belching and scratching, and it would still
+be only 7 a.m.  when we were ready to actually emerge from bed.
+		-- Dave Barry, "$#$%#^%!^%&@%@!"
+%
+What you don't know can hurt you, only you won't know it.
+%
+What's another word for "thesaurus"?
+		-- Steven Wright
+%
+	"What's that thing?"
+	"Well, it's a highly technical, sensitive instrument we use in
+computer repair.  Being a layman, you probably can't grasp exactly what
+it does.  We call it a two-by-four."
+		-- Jeff MacNelley, "Shoe"
+%
+What's the use of a good quotation if you can't change it?
+		-- Dr. Who
+%
+Whatever became of eternal truth?
+%
+Whatever became of Strange de Jim?  Well, he found a substitute for
+cocaine: "You cover Q-tips with sandpaper and ram them up your nostrils
+as far as they will go.  Then you sniff talcum powder while shredding
+hundred dollar bills."
+		-- Herb Caen
+%
+Whatever is not nailed down is mine.  What I can pry loose is not
+nailed down.
+		-- Collis P. Huntingdon
+%
+Whatever the missing mass of the universe is, I hope it's not
+cockroaches!
+		-- Mom
+%
+When a Banker jumps out of a window, jump after him -- that's where the
+money is.
+		-- Robespierre
+%
+When a fellow says, "It ain't the money but the principle of the
+thing," it's the money.
+		-- Kim Hubbard
+%
+When a fly lands on the ceiling, does it do a half roll or a half
+loop?
+%
+When a place gets crowded enough to require ID's, social collapse is
+not far away.  It is time to go elsewhere.  The best thing about space
+travel is that it made it possible to go elsewhere.
+		-- Robert Heinlein, "Time Enough For Love"
+%
+When a shepherd goes to kill a wolf, and takes his dog along to see the
+sport, he should take care to avoid mistakes.  The dog has certain
+relationships to the wolf the shepherd may have forgotten.
+		-- Robert Pirsig, "Zen and the Art of Motorcycle Maintenance"
+%
+When all other means of communication fail, try words.
+%
+When are you BUTTHEADS gonna learn that you can't oppose Gestapo
+tactics *with* Gestapo tactics?
+		-- Reuben Flagg
+%
+When asked by an anthropologist what the Indians called America before
+the white men came, an Indian said simply "Ours."
+		-- Vine Deloria, Jr.
+%
+When does summertime come to Minnesota, you ask?
+Well, last year, I think it was a Tuesday.
+%
+When God endowed human beings with brains, He did not intend to
+guarantee them.
+%
+When I get real bored, I like to drive downtown and get a great
+parking spot, then sit in my car and count how many people ask me if
+I'm leaving.
+		-- Steven Wright
+%
+When I heated my home with oil, I used an average of 800 gallons a
+year.  I have found that I can keep comfortably warm for an entire
+winter with slightly over half that quantity of beer.
+		-- Dave Barry, "Postpetroleum Guzzler"
+%
+When I said "we", officer, I was referring to myself, the four young
+ladies, and, of course, the goat.
+%
+When I was a boy I was told that anybody could become President.
+Now I'm beginning to believe it.
+		-- Clarence Darrow
+%
+When I was a kid I said to my father one afternoon, "Daddy, will you
+take me to the zoo?" He answered, "If the zoo wants you let them come
+and get you."
+		-- Jerry Lewis
+%
+When I was crossing the border into Canada, they asked if I had any
+firearms with me.  I said, `Well, what do you need?'
+		-- Steven Wright
+%
+When I was in school, I cheated on my metaphysics exam:
+I looked into the soul of the boy sitting next to me.
+		-- Woody Allen
+%
+When I was seven years old, I was once reprimanded by my mother for an
+act of collective brutality in which I had been involved at school.  A
+group of seven-year-olds had been teasing and tormenting a
+six-year-old.  "It is always so," my mother said.  "You do things
+together which not one of you would think of doing alone." ...
+Wherever one looks in the world of human organization, collective
+responsibility brings a lowering of moral standards.  The military
+establishment is an extreme case, an organization which seems to have
+been expressly designed to make it possible for people to do things
+together which nobody in his right mind would do alone.
+		-- Freeman Dyson, "Weapons and Hope"
+%
+When I was younger, I could remember anything, whether it had happened
+or not; but my faculties are decaying now and soon I shall be so I
+cannot remember any but the things that never happened.  It is sad to
+go to pieces like this but we all have to do it.
+		-- Mark Twain
+%
+When in doubt, do what the President does -- guess.
+%
+When in doubt, tell the truth.
+		-- Mark Twain
+%
+When in doubt, use brute force.
+		-- Ken Thompson
+%
+When in panic, fear and doubt,
+Drink in barrels, eat, and shout.
+%
+When love is gone, there's always justice.
+And when justice is gone, there's always force.
+And when force is gone, there's always Mom.
+Hi, Mom!
+		-- Laurie Anderson
+%
+When Marriage is Outlawed,
+Only Outlaws will have Inlaws.
+%
+When more and more people are thrown out of work, unemployment
+results.
+		-- Calvin Coolidge
+%
+When one woman was asked how long she had been going to symphony
+concerts, she paused to calculate and replied, "Forty-seven years --
+and I find I mind it less and less."
+		-- Louise Andrews Kent
+%
+When properly administered, vacations do not diminish productivity:
+for every week you're away and get nothing done, there's another when
+your boss is away and you get twice as much done.
+		-- Daniel B. Luten
+%
+When someone says "I want a programming language in which I need only
+say what I wish done," give him a lollipop.
+%
+When the going gets tough, the tough get empirical
+		-- Jon Carroll
+%
+When the government bureau's remedies don't match your problem, you
+modify the problem, not the remedy.
+%
+When the Ngdanga tribe of West Africa hold their moon love ceremonies,
+the men of the tribe bang their heads on sacred trees until they get a
+nose bleed, which usually cures them of ____that.
+		-- Mike Harding, "The Armchair Anarchist's Almanac"
+%
+When the speaker and he to whom he is speaks do not understand, that is
+metaphysics.
+		-- Voltaire
+%
+When the Universe was not so out of whack as it is today, and all the
+stars were lined up in their proper places, you could easily count them
+from left to right, or top to bottom, and the larger and bluer ones
+were set apart, and the smaller yellowing types pushed off to the
+corners as bodies of a lower grade ...
+		-- Stanislaw Lem, "Cyberiad"
+%
+When the weight of the paperwork equals the weight of the plane, the
+plane will fly.
+		-- Donald Douglas
+%
+When two people are under the influence of the most violent, most
+insane, most delusive, and most transient of passions, they are
+required to swear that they will remain in that excited, abnormal, and
+exhausting condition continuously until death do them part.
+		-- George Bernard Shaw
+%
+When we are planning for posterity, we ought to remember that
+virtue is not hereditary.
+		-- Thomas Paine
+%
+When we understand knowledge-based systems, it will be as before --
+except our fingertips will have been singed.
+		-- Epigrams in Programming, ACM SIGPLAN Sept.  1982
+%
+When you are about to do an objective and scientific piece of
+investigation of a topic, it is well to have the answer firmly in hand,
+so that you can proceed forthrightly, without being deflected or
+swayed, directly to the goal.
+		-- Amrom Katz
+%
+When you are in it up to your ears, keep your mouth shut.
+%
+When you don't know what you are doing, do it neatly.
+%
+When you have an efficient government, you have a dictatorship.
+		-- Harry Truman
+%
+	When you have shot and killed a man you have in some measure
+clarified your attitude toward him.  You have given a definite answer
+to a definite problem.  For better or worse you have acted decisively.
+	In a way, the next move is up to him.
+		-- R. A. Lafferty
+%
+When you have to kill a man it costs nothing to be polite.
+		-- Winston Churchill, On formal declarations of war
+%
+When you know absolutely nothing about the topic, make your forecast by
+asking a carefully selected probability sample of 300 others who don't
+know the answer either.
+		-- Edgar R. Fiedler
+%
+When you make your mark in the world, watch out for guys with erasers.
+		-- The Wall Street Journal
+%
+When you try to make an impression, the chances are that is the
+impression you will make.
+%
+When you're away, I'm restless, lonely,
+Wretched, bored, dejected; only
+Here's the rub, my darling dear
+I feel the same when you are near.
+		-- Samuel Hoffenstein, "When You're Away"
+%
+When you're not looking at it, this fortune is written in FORTRAN.
+%
+Whenever anyone says, "theoretically", they really mean, "not really".
+		-- Dave Parnas
+%
+Whenever I hear anyone arguing for slavery, I feel a strong impulse to
+see it tried on him personally.
+		-- A. Lincoln
+%
+Whenever people agree with me I always feel I must be wrong.
+		-- Oscar Wilde
+%
+Whenever the literary German dives into a sentence, that is the last
+you are going to see of him until he emerges on the other side of his
+Atlantic with his verb in his mouth.
+		-- Mark Twain
+		   "Connecticut Yankee in King Arthur's Court"
+%
+Whenever you find that you are on the side of the majority,
+it is time to reform.
+		-- Mark Twain
+%
+WHERE CAN THE MATTER BE
+
+	Oh, dear, where can the matter be
+	When it's converted to energy?
+	There is a slight loss of parity.
+	Johnny's so long at the fair.
+%
+Where humor is concerned there are no standards -- no one can say what
+is good or bad, although you can be sure that everyone will.
+		-- John Kenneth Galbraith
+%
+Where there's a will, there's an Inheritance Tax.
+%
+Whether you can hear it or not
+The Universe is laughing behind your back
+		-- National Lampoon, "Deteriorata"
+%
+Which is worse: ignorance or apathy?  Who knows?  Who cares?
+%
+While anyone can admit to themselves they were wrong, the true test is
+admission to someone else.
+%
+While Europe's eye is fix'd on mighty things,
+The fate of empires and the fall of kings;
+While quacks of State must each produce his plan,
+And even children lisp the Rights of Man;
+Amid this mighty fuss just let me mention,
+The Rights of Woman merit some attention.
+		-- Robert Burns, Address on "The Rights of Woman",
+		   November 26, 1792
+%
+While having never invented a sin, I'm trying to perfect several.
+%
+While it may be true that a watched pot never boils, the one you don't
+keep an eye on can make an awful mess of your stove.
+		-- Edward Stevenson
+%
+While money can't buy happiness, it certainly lets you choose your own
+form of misery.
+%
+While money doesn't buy love, it puts you in a great bargaining position.
+%
+While most peoples' opinions change,
+the conviction of their correctness never does.
+%
+While you don't greatly need the outside world, it's still very
+reassuring to know that it's still there.
+%
+While your friend holds you affectionately by both your hands you are
+safe, for you can watch both of his.
+		-- Ambrose Bierce, "The Devil's Dictionary"
+%
+Whistler's Law:
+	You never know who is right, but you always know who is in
+	charge.
+%
+"Who cares if it doesn't do anything?  It was made with our new
+Triple-Iso-Bifurcated-Krypton-Gate-MOS process ..."
+%
+Who made the world I cannot tell;
+'Tis made, and here am I in hell.
+My hand, though now my knuckles bleed,
+I never soiled with such a deed.
+		-- A. E. Housman
+%
+Who messed with my anti-paranoia shot?
+%
+Who needs friends when you can sit alone in your room and drink?
+%
+Who's on first?
+%
+"Whom are you?" said he, for he had been to night school.
+		-- George Ade
+%
+Whom computers would destroy, they must first drive mad.
+%
+Whom the gods wish to destroy they first call promising.
+%
+Why are we importing all these highbrow plays like "Amadeus"?  I could
+have told you Mozart was a jerk for nothing.
+		-- Ian Shoales
+%
+Why be a man when you can be a success?
+		-- Bertolt Brecht
+%
+Why bother building any more nuclear warheads until we use the ones we
+have?
+%
+Why can't you be a non-conformist like everyone else?
+%
+Why did the Lord give us so much quickness of movement unless it was to
+avoid responsibility with?
+%
+Why did the Roman Empire collapse?
+What is the Latin for office automation?
+%
+Why do we have two eyes?  To watch 3-D movies with.
+%
+Why does man kill?  He kills for food.  And not only food: frequently
+there must be a beverage.
+		-- Woody Allen, "Without Feathers"
+%
+Why does New Jersey have more toxic waste dumps and California have
+more lawyers?
+
+New Jersey had first choice.
+%
+Why don't elephants eat penguins ?
+
+Because they can't get the wrappers off ...
+%
+Why I Can't Go Out With You:
+
+I'd LOVE to, but ...
+	-- I have to floss my cat.
+	-- I've dedicated my life to linguini.
+	-- I need to spend more time with my blender.
+	-- it wouldn't be fair to the other Beautiful People.
+	-- it's my night to pet the dog/ferret/goldfish.
+	-- I'm going downtown to try on some gloves.
+	-- I have to check the freshness dates on my dairy products.
+	-- I'm going down to the bakery to watch the buns rise.
+	-- I have an appointment with a cuticle specialist.
+	-- I have some really hard words to look up.
+	-- I've got a Friends of the Lowly Rutabaga meeting.
+	-- I promised to help a friend fold road maps.
+%
+Why is it that we rejoice at a birth and grieve at a funeral?  It is
+because we are not the person involved.
+		-- Mark Twain
+%
+Why is the alphabet in that order?  Is it because of that song?
+		-- Stephen Wright
+%
+Why isn't there a special name for the tops of your feet?
+		-- Lily Tomlin
+%
+Why must you tell me all your secrets when it's hard enough to love
+you knowing nothing?
+		-- Lloyd Cole and the Commotions
+%
+Why not have an old-fashioned Christmas for your family this year?
+Just picture the scene in your living room on Christmas morning as your
+children open their old-fashioned presents.
+
+Your 11-year-old son: "What the heck is this?"
+
+You: "A spinning top!  You spin it around, and then eventually it
+	falls down.  What fun!  Ha, ha!"
+
+Son: "Is this a joke?  Jason Thompson's parents got him a computer
+	with two disk drives and 128 kilobytes of random-access memory,
+	and I get this cretin TOP?"
+
+Your 8-year-old daughter: "You think that's bad?  Look at this."
+
+You: "It's figgy pudding!  What a treat!"
+
+Daughter: "It looks like goat barf."
+		-- Dave Barry, "Simple, Homespun Gifts"
+%
+Why was I born with such contemporaries?
+		-- Oscar Wilde
+%
+Why You Can't Run When There's Trouble in the Office:
+	No matter where you stand, no matter how far or fast you flee,
+when it hits the fan, as much as possible will be propelled in your
+direction, and almost none will be returned to the source.
+		-- John L. Shelton
+%
+Wiker's Law:
+	Government expands to absorb revenue and then some.
+%
+		William Safire's Rules for Writers:
+
+Remember to never split an infinitive.  The passive voice should never
+be used.  Do not put statements in the negative form.  Verbs have to
+agree with their subjects.  Proofread carefully to see if you words
+out.  If you reread your work, you can find on rereading a great deal
+of repetition can be avoided by rereading and editing.  A writer must
+not shift your point of view.  And don't start a sentence with a
+conjunction.  (Remember, too, a preposition is a terrible word to end a
+sentence with.) Don't overuse exclamation marks!!  Place pronouns as
+close as possible, especially in long sentences, as of 10 or more
+words, to their antecedents.  Writing carefully, dangling participles
+must be avoided.  If any word is improper at the end of a sentence, a
+linking verb is.  Take the bull by the hand and avoid mixing
+metaphors.  Avoid trendy locutions that sound flaky.  Everyone should
+be careful to use a singular pronoun with singular nouns in their
+writing.  Always pick on the correct idiom.  The adverb always follows
+the verb.  Last but not least, avoid cliches like the plague; seek
+viable alternatives.
+%
+Williams and Holland's Law:
+	If enough data is collected, anything may be proven by
+	statistical methods.
+%
+Winter is the season in which people try to keep the house as warm as
+it was in the summer, when they complained about the heat.
+%
+Wit, n.:
+	The salt with which the American Humorist spoils his cookery ...
+	by leaving it out.
+		-- Ambrose Bierce, "The Devil's Dictionary"
+%
+With a gentleman I try to be a gentleman and a half, and with a fraud I
+try to be a fraud and a half.
+		-- Otto von Bismark
+%
+With a rubber duck, one's never alone.
+		-- "The Hitchhiker's Guide to the Galaxy"
+%
+With all the fancy scientists in the world, why can't they just once
+build a nuclear balm?
+%
+With every passing hour our solar system comes forty-three thousand
+miles closer to globular cluster M13 in the constellation Hercules, and
+still there are some misfits who continue to insist that there is no
+such thing as progress.
+		-- Ransom K. Ferm
+%
+Without ice cream life and fame are meaningless.
+%
+Wombat's Laws of Computer Selection:
+	(1) If it doesn't run Unix, forget it.
+	(2) Any computer design over 10 years old is obsolete.
+	(3) Anything made by IBM is junk.  (See number 2)
+	(4) The minimum acceptable CPU power for a single user is a
+	    VAX/780 with a floating point accelerator.
+	(5) Any computer with a mouse is worthless.
+		-- Rich Kulawiec
+%
+Wood is highly ecological, since trees are a renewable resource.  If
+you cut down a tree, another will grow in its place.  And if you cut
+down the new tree, still another will grow.  And if you cut down that
+tree, yet another will grow, only this one will be a mutation with
+long, poisonous tentacles and revenge in its heart, and it will sit
+there in the forest, cackling and making elaborate plans for when you
+come back.
+
+Wood heat is not new.  It dates back to a day millions of years ago,
+when a group of cavemen were sitting around, watching dinosaurs rot.
+Suddenly, lightning struck a nearby log and set it on fire.  One of the
+cavemen stared at the fire for a few minutes, then said: "Hey!  Wood
+heat!" The other cavemen, who did not understand English, immediately
+beat him to death with stones.  But the key discovery had been made,
+and from that day forward, the cavemen had all the heat they needed,
+although their insurance rates went way up.
+		-- Dave Barry, "Postpetroleum Guzzler"
+%
+Work Rule: Leave of Absence (for an Operation):
+	We are no longer allowing this practice.  We wish to discourage any
+	thoughts that you may not need all of whatever you have, and you
+	should not consider having anything removed.  We hired you as you
+	are, and to have anything removed would certainly make you less than
+	we bargained for.
+%
+Workers of the world, arise!  You have nothing to lose but your
+chairs.
+%
+World War Three can be averted by adherence to a strictly enforced
+dress code!
+%
+Worst Month of 1981 for Downhill Skiing:
+	August.  The lines are the shortest, though.
+		-- Steve Rubenstein
+%
+Worst Month of the Year:
+	February.  February has only 28 days in it, which means that if
+	you rent an apartment, you are paying for three full days you don't
+	get.  Try to avoid Februarys whenever possible.
+		-- Steve Rubenstein
+%
+Worst Response To A Crisis, 1985:
+	From a readers' Q and A column in TV GUIDE: "If we get involved
+	in a nuclear war, would the electromagnetic pulses from exploding
+	bombs damage my videotapes?"
+%
+Worst Vegetable of the Year:
+	The brussels sprout.  This is also the worst vegetable of next
+	year.
+		-- Steve Rubenstein
+%
+"Would you tell me, please, which way I ought to go from here?"
+
+"That depends a good deal on where you want to get to," said the Cat.
+		-- Lewis Carroll
+%
+Wouldn't the sentence "I want to put a hyphen between the words Fish
+and And and And and Chips in my Fish-And-Chips sign" have been clearer
+if quotation marks had been placed before Fish, and between Fish and
+and, and and and And, and And and and, and and and And, and And and
+and, and and and Chips, as well as after Chips?
+%
+Write-Protect Tab, n.:
+	A small sticker created to cover the unsightly notch carelessly
+	left by disk manufacturers.  The use of the tab creates an error
+	message once in a while, but its aesthetic value far outweighs the
+	momentary inconvenience.
+		-- Robb Russon
+%
+Writing about music is like dancing about architecture.
+		-- Frank Zappa
+%
+"Wrong," said Renner.
+
+"The tactful way," Rod said quietly, "the polite way to disagree with
+the Senator would be to say, `That turns out not to be the case.'"
+%
+X-rated movies are all alike -- the only thing they leave to the
+imagination is the plot.
+%
+Xerox does it again and again and again and ...
+%
+Xerox never comes up with anything original.
+%
+XIIdigitation, n.:
+	The practice of trying to determine the year a movie was made
+by deciphering the Roman numerals at the end of the credits.
+		-- Rich Hall, "Sniglets"
+%
+"Yacc" owes much to a most stimulating collection of users, who have
+goaded me beyond my inclination, and frequently beyond my ability in
+their endless search for "one more feature".  Their irritating
+unwillingness to learn how to do things my way has usually led to my
+doing things their way; most of the time, they have been right.
+		-- Stephen C. Johnson, "Yacc guide acknowledgements"
+%
+Yea, though I walk through the valley of the shadow of APL, I shall
+fear no evil, for I can string six primitive monadic and dyadic
+operators together.
+		-- Steve Higgins
+%
+"Yeah, but you're taking the universe out of context."
+%
+Year, n.:
+	A period of three hundred and sixty-five disappointments.
+		-- Ambrose Bierce, "The Devil's Dictionary"
+%
+Yes, but every time I try to see things your way, I get a headache.
+%
+Yes, but which self do you want to be?
+%
+Yesterday I was a dog.  Today I'm a dog.
+Tomorrow I'll probably still be a dog.
+Sigh!  There's so little hope for advancement.
+		-- Snoopy
+%
+Yesterday upon the stair
+I met a man who wasn't there.
+He wasn't there again today --
+I think he's from the CIA.
+%
+Yield to Temptation ...  it may not pass your way again.
+		-- Lazarus Long, "Time Enough for Love"
+%
+Yinkel, n.:
+	A person who combs his hair over his bald spot, hoping no one
+	will notice.
+		-- Rich Hall, "Sniglets"
+%
+You are a very redundant person, that's what kind of person you are.
+%
+You are here:
+		***
+		***
+	     *********
+	      *******
+	       *****
+		***
+		 *
+
+		 But you're not all there.
+%
+"You are old, Father William," the young man said,
+	"All your papers these days look the same;
+Those William's would be better unread --
+	Do these facts never fill you with shame?"
+
+"In my youth," Father William replied to his son,
+	"I wrote wonderful papers galore;
+But the great reputation I found that I'd won,
+	Made it pointless to think any more."
+%
+"You are old, father William," the young man said,
+	"And your hair has become very white;
+And yet you incessantly stand on your head --
+	Do you think, at your age, it is right?"
+
+"In my youth," father William replied to his son,
+	"I feared it might injure the brain;
+But, now that I'm perfectly sure I have none,
+	Why, I do it again and again."
+		-- Lewis Carroll
+%
+"You are old," said the youth, "and I'm told by my peers
+	That your lectures bore people to death.
+Yet you talk at one hundred conventions per year --
+	Don't you think that you should save your breath?"
+
+"I have answered three questions and that is enough,"
+	Said his father, "Don't give yourself airs!
+Do you think I can listen all day to such stuff?
+	Be off, or I'll kick you downstairs!"
+%
+"You are old," said the youth, "and your jaws are too weak
+	For anything tougher than suet;
+Yet you finished the goose, with the bones and the beak --
+	Pray, how did you manage to do it?"
+
+"In my youth," said his father, "I took to the law,
+	And argued each case with my wife;
+And the muscular strength which it gave to my jaw,
+	Has lasted the rest of my life."
+		-- Lewis Carroll
+%
+"You are old," said the youth, "and your programs don't run,
+	And there isn't one language you like;
+Yet of useful suggestions for help you have none --
+	Have you thought about taking a hike?"
+
+"Since I never write programs," his father replied,
+	"Every language looks equally bad;
+Yet the people keep paying to read all my books
+	And don't realize that they've been had."
+%
+"You are old," said the youth, "as I mentioned before,
+	And have grown most uncommonly fat;
+Yet you turned a back-somersault in at the door --
+	Pray what is the reason of that?"
+
+"In my youth," said the sage, as he shook his grey locks,
+	"I kept all my limbs very supple
+By the use of this ointment -- one shilling the box --
+	Allow me to sell you a couple?"
+		-- Lewis Carroll
+%
+"You are old," said the youth, "as I mentioned before,
+	And make errors few people could bear;
+You complain about everyone's English but yours --
+	Do you really think this is quite fair?"
+
+"I make lots of mistakes," Father William declared,
+	"But my stature these days is so great
+That no critic can hurt me -- I've got them all scared,
+	And to stop me it's now far too late."
+%
+"You are old," said the youth, "one would hardly suppose
+	That your eye was as steady as ever;
+Yet you balanced an eel on the end of your nose --
+	What made you so awfully clever?"
+
+"I have answered three questions, and that is enough,"
+	Said his father.  "Don't give yourself airs!
+Do you think I can listen all day to such stuff?
+	Be off, or I'll kick you down stairs!"
+		-- Lewis Carroll
+%
+You are only young once, but you can stay immature indefinitely.
+%
+You are the only person to ever get this message.
+%
+You are wise, witty, and wonderful, but you spend too much time reading
+this sort of trash.
+%
+You buttered your bread, now lie in it!
+%
+You can always tell the Christmas season is here when you start getting
+incredibly dense, tinfoil-and-ribbon- wrapped lumps in the mail.
+Fruitcakes make ideal gifts because the Postal Service has been unable
+to find a way to damage them.  They last forever, largely because
+nobody ever eats them.  In fact, many smart people save the fruitcakes
+they receive and send them back to the original givers the next year;
+some fruitcakes have been passed back and forth for hundreds of years.
+
+The easiest way to make a fruitcake is to buy a darkish cake, then
+pound some old, hard fruit into it with a mallet.  Be sure to wear
+safety glasses.
+		-- Dave Barry, "Simple, Homespun Gifts"
+%
+You can bring any calculator you like to the midterm, as long as it
+doesn't dim the lights when you turn it on.
+		-- Hepler, Systems Design 182
+%
+You can create your own opportunities this week.
+Blackmail a senior executive.
+%
+You can do this in a number of ways.  IBM chose to do all of them.
+Why do you find that funny?
+		-- D. Taylor, Computer Science 350, University of Washington
+%
+You can get more of what you want with a kind word and a gun than you
+can with just a kind word.
+		-- Bumper Sticker
+%
+You can learn many things from children.  How much patience you have,
+for instance.
+		-- Franklin P. Jones
+%
+You can make it illegal, but you can't make it unpopular.
+%
+You can measure a programmer's perspective by noting his attitude on
+the continuing viability of FORTRAN.
+		-- Alan Perlis
+%
+You can only live once, but if you do it right, once is enough.
+%
+You can take all the impact that science considerations have on funding
+decisions at NASA, put them in the navel of a flea, and have room left
+over for a caraway seed and Tony Calio's heart.
+		-- F. Allen
+%
+You can tell how far we have to go, when FORTRAN is the language of
+supercomputers.
+		-- Steven Feiner
+%
+You can tune a piano, but you can't tuna fish.
+%
+You can write a small letter to Grandma in the filename.
+		-- Forbes Burkowski, Computer Science 454
+%
+You can't carve your way to success without cutting remarks.
+%
+You can't have everything.  Where would you put it?
+		-- Steven Wright
+%
+You can't hold a man down without staying down with him.
+		-- Booker T. Washington
+%
+You can't judge a book by the way it wears its hair.
+%
+You can't make a program without broken egos.
+%
+You can't start worrying about what's going to happen.  You get spastic
+enough worrying about what's happening now.
+		-- Lauren Bacall
+%
+You can't survive by sucking the juice from a wet mitten.
+		-- Charles Schulz, "Things I've Had to Learn Over and
+		   Over and Over"
+%
+You can't teach people to be lazy - either they have it, or they
+don't.
+		-- Dagwood Bumstead
+%
+You cannot achieve the impossible without attempting the absurd.
+%
+You cannot kill time without injuring eternity.
+%
+You cannot propel yourself forward by patting yourself on the back.
+%
+You could get a new lease on life -- if only you didn't need the first
+and last month in advance.
+%
+You couldn't even prove the White House staff sane beyond a reasonable
+doubt.
+		-- Ed Meese, on the Hinckley verdict
+%
+You do not have mail.
+%
+You don't have to think too hard when you talk to teachers.
+		-- J. D. Salinger
+%
+You don't sew with a fork, so I see no reason to eat with knitting
+needles.
+		-- Miss Piggy, on eating Chinese Food
+%
+You first have to decide whether to use the short or the long form.
+The short form is what the Internal Revenue Service calls "simplified",
+which means it is designed for people who need the help of a Sears
+tax-preparation expert to distinguish between their first and last
+names.  Here's the complete text:
+
+	"(1) How much did you make?  (AMOUNT)
+	"(2) How much did we here at the government take out?  (AMOUNT)
+	"(3) Hey!  Sounds like we took too much!  So we're going to
+	     send an official government check for (ONE-FIFTEENTH OF
+	     THE AMOUNT WE TOOK) directly to the (YOUR LAST NAME)
+	     household at (YOUR ADDRESS), for you to spend in any way
+	     you please!  Which just goes to show you, (YOUR FIRST
+	     NAME), that it pays to file the short form!"
+
+The IRS wants you to use this form because it gets to keep most of your
+money.  So unless you have pond silt for brains, you want the long
+form.
+		-- Dave Barry, "Sweating Out Taxes"
+%
+You have a tendency to feel you are superior to most computers.
+%
+You have acquired a scroll entitled 'irk gleknow mizk'(n).--More--
+
+This is an IBM Manual scroll.--More--
+
+You are permanently confused.
+		-- Dave Decot
+%
+You have an unusual magnetic personality.  Don't walk too close to
+metal objects which are not fastened down.
+%
+You have junk mail.
+%
+You have the body of a 19 year old.  Please return it before it gets
+wrinkled.
+%
+You have the capacity to learn from mistakes.
+You'll learn a lot today.
+%
+You know it's going to be a bad day when you want to put on the clothes
+you wore home from the party and there aren't any.
+%
+You know the great thing about TV? If something important happens
+anywhere at all in the world, no matter what time of the day or night,
+you can always change the channel.
+		-- Jim Ignatowski
+%
+You know you have a small apartment when Rice Krispies echo.
+		-- S. Rickly Christian
+%
+You know you're a little fat if you have stretch marks on your car.
+		-- Cyrus, Chicago Reader 1/22/82
+%
+You know you've been spending too much time on the computer when your
+friend misdates a check, and you suggest adding a "++" to fix it.
+%
+You know you've landed gear-up when it takes full power to taxi.
+%
+	"You know, it's at times like this when I'm trapped in a Vogon
+airlock with a man from Betelgeuse and about to die of asphyxiation in
+deep space that I really wish I'd listened to what my mother told me
+when I was young!"
+	"Why, what did she tell you?"
+	"I don't know, I didn't listen!"
+		-- Douglas Adams, "Hitchhiker's Guide to the Galaxy"
+%
+You look like a million dollars.  All green and wrinkled.
+%
+You may be recognized soon.  Hide.
+%
+You may be sure that when a man begins to call himself a "realist," he
+is preparing to do something he is secretly ashamed of doing.
+		-- Sydney Harris
+%
+You may easily play a joke on a man who likes to argue -- agree with
+him.
+		-- Ed Howe
+%
+You may have heard that a dean is to faculty as a hydrant is to a dog.
+		-- Alfred Kahn
+%
+You men out there probably think you already know how to dress for
+success.  You know, for example, that you should not wear leisure suits
+or white plastic belts and shoes, unless you are going to a costume
+party disguised as a pig farmer vacationing at Disney World.
+		-- Dave Barry, "How to Dress for Real Success"
+%
+You might have mail.
+%
+You must realize that the computer has it in for you.  The irrefutable
+proof of this is that the computer always does what you tell it to do.
+%
+You need no longer worry about the future.
+This time tomorrow you'll be dead.
+%
+You need only reflect that one of the best ways to get yourself a
+reputation as a dangerous citizen these days is to go about repeating
+the very phrases which our founding fathers used in the struggle for
+independence.
+		-- Charles A. Beard
+%
+You never know how many friends you have until you rent a house on the
+beach.
+%
+You or I must yield up his life to Ahrimanes.  I would rather it were
+you.  I should have no hesitation in sacrificing my own life to spare
+yours, but we take stock next week, and it would not be fair on the
+company.
+		-- J. Wellington Wells
+%
+You possess a mind not merely twisted, but actually sprained.
+%
+You probably wouldn't worry about what people think of you if you could
+know how seldom they do.
+		-- Olin Miller.
+%
+You should emulate your heros, but don't carry it too far.  Especially
+if they are dead.
+%
+You should never bet against anything in science at odds of more than
+about 10^12 to 1.
+		-- Ernest Rutherford
+%
+You should never wear your best trousers when you go out to fight for
+freedom and liberty.
+		-- Henrik Ibsen
+%
+You should not use your fireplace, because scientists now believe that,
+contrary to popular opinion, fireplaces actually remove heat from
+houses.  Really, that's what scientists believe.  In fact many
+scientists actually use their fireplaces to cool their houses in the
+summer.  If you visit a scientist's house on a sultry August day,
+you'll find a cheerful fire roaring on the hearth and the scientist
+sitting nearby, remarking on how cool he is and drinking heavily.
+		-- Dave Barry, "Postpetroleum Guzzler"
+%
+You should tip the waiter $10, minus $2 if he tells you his name,
+another $2 if he claims it will be His Pleasure to serve you and
+another $2 for each "special" he describes involving confusing terms
+such as "shallots," and $4 if the menu contains the word "fixin's." In
+many restaurants, this means the waiter will actually owe you money.
+If you are traveling with a child aged six months to three years, you
+should leave an additional amount equal to twice the bill to compensate
+for the fact that they will have to take the banquette out and burn it
+because the cracks are wedged solid with gobbets made of partially
+chewed former restaurant rolls saturated with baby spit.
+
+In New York, tip the taxicab driver $40 if he does not mention his
+hemorrhoids.
+		-- Dave Barry, "The Stuff of Etiquette"
+%
+"You should, without hesitation, pound your typewriter into a
+plowshare, your paper into fertilizer, and enter agriculture"
+		-- Business Professor, University of Georgia
+%
+You think Oedipus had a problem -- Adam was Eve's mother.
+%
+	YOU TOO CAN MAKE BIG MONEY IN THE EXCITING FIELD OF
+		      PAPER SHUFFLING!
+
+Mr. TAA of Muddle, Mass.  says: "Before I took this course I used to be
+a lowly bit twiddler.  Now with what I learned at MIT Tech I feel
+really important and can obfuscate and confuse with the best."
+
+Mr. MARC had this to say: "Ten short days ago all I could look forward
+to was a dead-end job as a engineer.  Now I have a promising future and
+make really big Zorkmids."
+
+MIT Tech can't promise these fantastic results to everyone, but when
+you earn your MDL degree from MIT Tech your future will be brighter.
+
+		SEND FOR OUR FREE BROCHURE TODAY!
+%
+You too can wear a nose mitten.
+%
+You will be a winner today.  Pick a fight with a four-year-old.
+%
+You will be attacked by a beast who has the body of a wolf, the tail of
+a lion, and the face of Donald Duck.
+%
+You will be surprised by a loud noise.
+%
+You will be Told about it Tomorrow.  Go Home and Prepare Thyself.
+%
+You will feel hungry again in another hour.
+%
+You will lose your present job and have to become a door to door
+mayonnaise salesman.
+%
+	You will remember, Watson, how the dreadful business of the
+Abernetty family was first brought to my notice by the depth which the
+parsley had sunk into the butter upon a hot day.
+		-- Sherlock Holmes
+%
+You will think of something funnier than this to add to the fortunes.
+%
+You worry too much about your job.
+Stop it.  You're not paid enough to worry.
+%
+You'd better beat it.  You can leave in a taxi.  If you can't get a
+taxi, you can leave in a huff.  If that's too soon, you can leave in a
+minute and a huff.
+		-- Groucho Marx
+%
+You'll never be the man your mother was!
+%
+You're at the end of the road again.
+%
+You're being followed.  Cut out the hanky-panky for a few days.
+%
+You're never too old to become younger.
+		-- Mae West
+%
+You're not drunk if you can lie on the floor without holding on.
+		-- Dean Martin
+%
+You're not my type.  For that matter, you're not even my species!!!
+%
+You've been leading a dog's life.  Stay off the furniture.
+%
+"You've got to have a gimmick if your band sucks."
+		-- Gary Giddens
+%
+"You've got to think about tomorrow!"
+
+"TOMORROW!  I haven't even prepared for *_________yesterday* yet!"
+%
+Your analyst has you mixed up with another patient.
+Don't believe a thing he tells you.
+%
+Your conscience never stops you from doing anything.  It just stops you
+from enjoying it.
+%
+Your fault: core dumped
+%
+	Your home electrical system is basically a bunch of wires that
+bring electricity into your home and take if back out before it has a
+chance to kill you.  This is called a "circuit".  The most common home
+electrical problem is when the circuit is broken by a "circuit
+breaker"; this causes the electricity to back up in one of the wires
+until it bursts out of an outlet in the form of sparks, which can
+damage your carpet.  The best way to avoid broken circuits is to change
+your fuses regularly.
+	Another common problem is that the lights flicker.  This
+sometimes means that your electrical system is inadequate, but more
+often it means that your home is possessed by demons, in which case
+you'll need to get a caulking gun and some caulking.  If you're not
+sure whether your house is possessed, see "The Amityville Horror", a
+fine documentary film based on an actual book.  Or call in a licensed
+electrician, who is trained to spot the signs of demonic possession,
+such as blood coming down the stairs, enormous cats on the dinette
+table, etc.
+		-- Dave Barry, "The Taming of the Screw"
+%
+Your life would be very empty if you had nothing to regret.
+%
+Your lucky color has faded.
+%
+Your lucky number has been disconnected.
+%
+Your lucky number is 3552664958674928.  Watch for it everywhere.
+%
+Your true value depends entirely on what you are compared with.
+%
+"Yow!  Am I having fun yet?"
+		-- Zippy the Pinhead
+%
+YOW!!  Everybody out of the GENETIC POOL!"
+%
+Zero Defects, n.:
+	The result of shutting down a production line.
+%
+Zounds!  I was never so bethumped with words
+since I first called my brother's father dad.
+		-- William Shakespeare, "King John"
+%
+Zymurgy's Law of Volunteer Labor:
+	People are always available for work in the past tense.
+	%
+Bite my shiny metal ass! - Bender
+%
+09 f9 11 02 9d 74 e3 5b d8 41 56 c5 63 56 88 c0 is the combination on Bruce's suitcase - Schneier Facts
+%
+2 + 2 = 5 for very large values of Bruce. - Schneier Facts
+%
+According to a recent survey, online buyers would trust ssl websites much more if their web browsers replaced the lock icon with a picture of Bruce Schneier. - Schneier Facts
+%
+Adi Shamir stopped working on factoring once he learnt that Bruce Schneier can solve sparse linear systems by shaking them Etch-a-sketch style. - Schneier Facts
+%
+AES stands for &quot;Ain't Encryption to Schneier.&quot; - Schneier Facts
+%
+Albert Einstein wears Bruce Schneier pajamas - Schneier Facts
+%
+Alice and Bob are talking about Bruce Schneier, and he knows it. - Schneier Facts
+%
+Alice and Bob got Eve pregnant together; the result was Bruce Schneier. - Schneier Facts
+%
+Alice and Bob met for the first time at Bruce Schneier's pool-party - Schneier Facts
+%
+All Bruce Schneier's bits are the most significant. - Schneier Facts
+%
+All infinite sets are countable -- by Bruce Schneier. - Schneier Facts
+%
+A mystery wrapped in an Enigma is no more puzzling to Bruce Schneier than a mystery wrapped in ROT-13. - Schneier Facts
+%
+An autographed picture of Bruce Schneier is all you need to securely wipe any hard-drive. - Schneier Facts
+%
+Anybody can invent a cryptosystem he cannot break himself.  Except Bruce Schneier. - Schneier Facts
+%
+Anyone who makes love to Bruce Schneier discovers a 0-day flaw in a crypto protocol the next day. - Schneier Facts
+%
+As a kid Bruce Schneier memorized PI; all of it. - Schneier Facts
+%
+As a way to hide recreational substances, Bruce Schneier invented a method to encrypt matter.  - Schneier Facts
+%
+As Bruce Schneier says there is no Oscar for security theatre. - Schneier Facts
+%
+As initialization vectors, 'Bruce Schneier' and 'Chuck Norris' are interchangeable. - Schneier Facts
+%
+At college, Bruce Schneier had his way with so many women that his dorm room was called &quot;The One-Time Pad.&quot; - Schneier Facts
+%
+Attempting to decrypt Bruce Schneier's cyphertext causes extreme time dilation - Schneier Facts
+%
+Autographed copies of &quot;Applied Cryptography&quot; reguarly sell for twice the going rate for enigma machines on eBay - Schneier Facts
+%
+A vigenere cipher with the Key &quot;BRUCESCHNEIER&quot; is in fact unbreakable. - Schneier Facts
+%
+Before you submit another fact here, beware that Bruce Schneier himself reviews them. - Schneier Facts
+%
+Beyond computational complexity, there is Schneiertational complexity - Schneier Facts
+%
+Bruce bench presses Core memory.  Encrypted Core memory. - Schneier Facts
+%
+Bruce can factor arbitrarily large numbers using only a slide-rule with both hands tied securely behind his back, but he has never had to because the last person who tried to tie his hands behind his back woke up in a seedy hotel in Southern Mexico without a kidney. - Schneier Facts
+%
+Bruce doesn't notice when people speak in tongues - Schneier Facts
+%
+Bruce force: recovering a password or key by typing it in correctly on the first try. - Schneier Facts
+%
+Bruce found a secure way to reuse a one-time pad. - Schneier Facts
+%
+Bruce is so influential that a blog link is indistinguishable from a DDoS attack - Schneier Facts
+%
+Bruce Schneier accurately predicts the random. - Schneier Facts
+%
+Bruce Schneier already has a backup plan for when the 2nd person discovers that P = NP. - Schneier Facts
+%
+Bruce Schneier already knows what you got him for Christmas.  - Schneier Facts
+%
+Bruce Schneier already SAID that, and he said it, like, 10 years ago. - Schneier Facts
+%
+Bruce Schneier always has prime ribs and scrambled eggs for breakfast. - Schneier Facts
+%
+Bruce Schneier always inhabits the soundness of error margin of your zero-knowledge crypto protocol - Schneier Facts
+%
+Bruce Schneier always knows how many jelly beans are in the jar - Schneier Facts
+%
+Bruce Schneier always uses keyless entry and keyless ignition. Just by showing a clenched fist. Even on cars that aren't equipped with it. - Schneier Facts
+%
+Bruce Schneier and Lance Armstrong once had a contest to see who had more testicles.  Bruce was forced to forfeit when no one could decrypt his scrotum. - Schneier Facts
+%
+Bruce Schneier assembled assembly...with his bare hands! - Schneier Facts
+%
+Bruce Schneier beard has the bigger prime number of hairs - Schneier Facts
+%
+Bruce Schneier; brain the size of a planet.... - Schneier Facts
+%
+Bruce Schneier built his entire house out of Euler Bricks with integer space diagonals. - Schneier Facts
+%
+Bruce Schneier can bend titanium alloy into a Penrose triangle. - Schneier Facts
+%
+Bruce Schneier can break elliptic curve cryptography by bending it to a circle. - Schneier Facts
+%
+Bruce Schneier can calculate MD5 hashes in his head.  For any length of data.  In constant time.  Drunk. - Schneier Facts
+%
+Bruce Schneier can calculate the permanent of a matrix in polytime. - Schneier Facts
+%
+Bruce Schneier can change most random distributions. With his fists. - Schneier Facts
+%
+Bruce Schneier can collapse the polynomial hierarchy, with a roundhouse kick to the face. - Schneier Facts
+%
+Bruce Schneier can compute discrete logarithms in polynomial time. With his fists. - Schneier Facts
+%
+Bruce Schneier can conduct secure multiparty computation... on his own - Schneier Facts
+%
+Bruce Schneier can construct groups that aren't isomorphic to groups of permutations. - Schneier Facts
+%
+Bruce Schneier can cook a perfect prime rib - Schneier Facts
+%
+Bruce Schneier can count to 2^256; on his fingers! - Schneier Facts
+%
+Bruce Schneier can crack a one-time pad before it's used. - Schneier Facts
+%
+Bruce Schneier can cross each of the 7 bridges of Konigsberg only once, and end back up where he started.    - Schneier Facts
+%
+Bruce Schneier can decipher NaN - Schneier Facts
+%
+Bruce Schneier can decrypt your PKI message with the public key. - Schneier Facts
+%
+Bruce Schneier can decypher line-noise. - Schneier Facts
+%
+Bruce Schneier can dehash your password from the &quot;x&quot; in /etc/passwd, without looking at /etc/shadow. - Schneier Facts
+%
+Bruce Schneier can detect entropy in a single bit - Schneier Facts
+%
+Bruce Schneier can detect stealth fighters with his antique radio. - Schneier Facts
+%
+Bruce Schneier can determine if a program terminates just by looking at it. And then the program terminates itself. - Schneier Facts
+%
+Bruce Schneier can determine the exact location and velocity of any particle that's being used by quantum cryptography. - Schneier Facts
+%
+Bruce Schneier can distinguish non-orthogonal quantum states. - Schneier Facts
+%
+Bruce Schneier can divide by zero. - Schneier Facts
+%
+Bruce Schneier can do co-ordinate substitution of Newton's Laws to a rotating frame of reference in his head while strapped to a centrifuge. - Schneier Facts
+%
+Bruce Schneier can draw a perfect circle with an Etch-a-Sketch. - Schneier Facts
+%
+Bruce Schneier can fill a knapsack in constant time without exceeding the weight. - Schneier Facts
+%
+Bruce Schneier can find Waldo in one chronon. - Schneier Facts
+%
+Bruce Schneier can force Brownian motion to go in one direction only - Schneier Facts
+%
+Bruce Schneier CAN forge his own signature. - Schneier Facts
+%
+Bruce Schneier can get exact answers using Monte Carlo methods with only one random sample. - Schneier Facts
+%
+Bruce Schneier can guarantee fair exchange without trusted third parties. - Schneier Facts
+%
+Bruce Schneier can hear sounds through vacuum. - Schneier Facts
+%
+Bruce Schneier can intercept information flow between quantumly entangled particles. - Schneier Facts
+%
+Bruce Schneier can inverse any matrix just by staring at it, even singular ones. - Schneier Facts
+%
+Bruce Schneier can log into any computer just by staring down the prompt. - Schneier Facts
+%
+Bruce Schneier can losslessly compress random data by 50%
+, with his fists. - Schneier Facts
+%
+Bruce Schneier can make onion routers cry. - Schneier Facts
+%
+Bruce Schneier can make pasta with ragu using the Sieve of Eratosthenes. - Schneier Facts
+%
+Bruce Schneier cannot lock himself out of his car. - Schneier Facts
+%
+Bruce Schneier can read and understand Perl programs. - Schneier Facts
+%
+Bruce Schneier can read captchas. - Schneier Facts
+%
+Bruce Schneier can receive and transmit RFID with his mind. - Schneier Facts
+%
+Bruce Schneier can recite pi.  Backwards. - Schneier Facts
+%
+Bruce Schneier can recover hard drives erased with Peter Gutmman's method using his Casio wrist calculator watch. - Schneier Facts
+%
+Bruce Schneier can reuse his printer cartridges. - Schneier Facts
+%
+Bruce Schneier can reverse any one-way cryptographic hash, just by staring it in the eye - Schneier Facts
+%
+Bruce Schneier can rotate size n matrices for any n with only two operations: his left fist and his right fist. - Schneier Facts
+%
+Bruce Schneier can securely wipe any hard drive by shaking it like an etch-a-sketch. - Schneier Facts
+%
+Bruce Schneier can see SHA-256 collisions by holding a hash up to a mirror and crossing his eyes. - Schneier Facts
+%
+Bruce Schneier can slam a logic gate.  - Schneier Facts
+%
+Bruce Schneier can smell weak keys. - Schneier Facts
+%
+Bruce Schneier can solve NP-Complete problems in NlogN time. - Schneier Facts
+%
+Bruce Schneier can solve x^2=-2, in Z. - Schneier Facts
+%
+Bruce Schneier can stop bullets with elliptic curves and can break elliptic curves with bullets. - Schneier Facts
+%
+Bruce Schneier can straighten out an elliptic curve with nothing but his teeth - Schneier Facts
+%
+Bruce Schneier can tap fiber optic cable just by smelling it. - Schneier Facts
+%
+Bruce Schneier can tell exactly where you are by reading ECHELON data. In realtime. - Schneier Facts
+%
+Bruce Schneier can tell the size of your shoes just by reading your e-mail address. - Schneier Facts
+%
+Bruce Schneier can tell you where to find your GPG key into the digits of PI.  - Schneier Facts
+%
+Bruce Schneier can't forge his own signature. - Schneier Facts
+%
+Bruce Schneier can tie cherry stems into Feistel nets with his - Schneier Facts
+%
+Bruce Schneier can tune an antenna by whistling the desired resonant frequency. - Schneier Facts
+%
+Bruce Schneier can van eck phreak Waldo on every page from three bookshelves away.  - Schneier Facts
+%
+Bruce Schneier can watch a Blue Ray encrypted movie, just by looking at the disk with his naked eye. - Schneier Facts
+%
+Bruce Schneier can watch diplomatic channels using a TiVo. - Schneier Facts
+%
+Bruce Schneier can write a recursive program that proves the Riemann Hypothesis. In Malbolge. - Schneier Facts
+%
+Bruce Schneier can zoom in further than you can on Google Maps. - Schneier Facts
+%
+Bruce Schneier counted an infinite set. Backwards. - Schneier Facts
+%
+Bruce Schneier counted to infinity - in complex numbers. - Schneier Facts
+%
+Bruce Schneier counts in binary. With his fists. - Schneier Facts
+%
+Bruce Schneier cracked BD+ in 3.14159265358979323846... seconds. - Schneier Facts
+%
+Bruce Schneier created the first Honey Pot; we now call it the Internet. - Schneier Facts
+%
+Bruce Schneier cuts meat in prime number lengths. - Schneier Facts
+%
+Bruce Schneier cuts the hair of every man who does not cut his own -- and is not confused by this fact. - Schneier Facts
+%
+Bruce Schneier decided the color of the blue box - Schneier Facts
+%
+Bruce Schneier decrypted the Bible. The plaintext read, &quot;Bruce Schneier&quot;. - Schneier Facts
+%
+Bruce Schneier decrypts with a universal turing machine. - Schneier Facts
+%
+Bruce Schneier deduced the state of Schrödinger's cat. It is Oklahoma. - Schneier Facts
+%
+Bruce Schneier derives his skills from arsenic contaminated squid jerky. - Schneier Facts
+%
+Bruce Schneier distrusts atomic clocks because the timing attacks are too obvious. - Schneier Facts
+%
+Bruce Schneier does not bother with challenge-response mechanisms. No such system dares to challenge him. - Schneier Facts
+%
+Bruce Schneier does not get kidney stones. He gets Rosetta Stones. - Schneier Facts
+%
+Bruce Schneier does not leak information on the EM spectrum: he emits the theme to The Good, The Bad, and The Ugly. - Schneier Facts
+%
+Bruce Schneier does not own a fridge or a stove -- he has rented a room to Maxwell's daemon - Schneier Facts
+%
+Bruce Schneier does not share forks when eating with dining philosophers. - Schneier Facts
+%
+Bruce Schneier does not sleep. He preempts everything. - Schneier Facts
+%
+Bruce Schneier does not slow down as he approaches the speed of light, the speed of light slows down as it approaches Bruce Schneier. - Schneier Facts
+%
+Bruce Schneier does not tie his shoes, he encrypts them. - Schneier Facts
+%
+Bruce Schneier doesn't believe in terrorist profiling because he already knows who all the terrorists are. - Schneier Facts
+%
+Bruce Schneier doesn't encrypt, he Bruce Schneiers - Schneier Facts
+%
+Bruce Schneier doesn't even know the meaning of the word ciphertext, because to him, everything is plaintext. - Schneier Facts
+%
+Bruce Schneier doesn't even trust Trent. Trent has to trust Bruce Schneier. - Schneier Facts
+%
+Bruce Schneier doesn't have a backdoor. - Schneier Facts
+%
+Bruce Schneier doesn't have a chin under his beard -- just more ciphertext. - Schneier Facts
+%
+Bruce Schneier doesn't keep secrets -- they keep themselves out of fear. - Schneier Facts
+%
+Bruce Schneier doesn't know the meaning of &quot;ciphertext&quot; -- only &quot;easy plaintext&quot; and &quot;very easy plaintext&quot;. - Schneier Facts
+%
+Bruce Schneier doesn't need a coin for the cola machine. - Schneier Facts
+%
+Bruce Schneier doesn't need a radio.  He can just listens to 'cat /dev/random &gt;/dev/audio' to find out what's going on anywhere in the world. - Schneier Facts
+%
+Bruce Schneier doesn't need backups because his hard drive knows that failure is not an option. - Schneier Facts
+%
+Bruce Schneier doesn't need facts. With one roundhouse-kick he can generate a formal proof for whatever he needs. - Schneier Facts
+%
+Bruce Schneier doesn't need full vulnerability disclosure because he already knows. - Schneier Facts
+%
+Bruce Schneier doesn't need steganography to hide data in innocent-looking files. He just pounds it in with his fist. - Schneier Facts
+%
+Bruce Schneier doesn't need to hide data with steganography - data hides from Bruce Schneier - Schneier Facts
+%
+Bruce Schneier doesn't own a dog. His doghouse is already filled with unusable cryptography products. - Schneier Facts
+%
+Bruce Schneier doesn't reduce matrices. He pounds them into a single equation with the desired solutions set. - Schneier Facts
+%
+Bruce Schneier doesn't use a keylogger.  He's standing right behind you. - Schneier Facts
+%
+Bruce Schneier doesn't use an IDE, or even a text editor, he uses an AK47 and a punch card. - Schneier Facts
+%
+Bruce Schneier doesn't use a public key ring. He uses public key brass knuckles. - Schneier Facts
+%
+Bruce Schneier doesn't use &quot;Baby Step, Giant Step&quot; to find discrete logs.  He uses &quot;Baby Step, Giant Step, Bruce Step&quot; and finds the answer in constant time. - Schneier Facts
+%
+Bruce Schneier doesn't use Tor. He just accesses sites from YOUR computer. - Schneier Facts
+%
+Bruce Schneier drinks from a Klein Bottle - Schneier Facts
+%
+Bruce Schneier eats 0s and 1s for breakfast. And snacks on pi. - Schneier Facts
+%
+Bruce Schneier expects the Spanish Inquisition. - Schneier Facts
+%
+Bruce Schneier factors integers in constant time. - Schneier Facts
+%
+Bruce Schneier feeds Schrödinger's cat on his back porch. Without opening the box. - Schneier Facts
+%
+Bruce Schneier finds SHA-512 collisions by banging hashes together. - Schneier Facts
+%
+Bruce Schneier found a diverging Cauchy-Seqence. - Schneier Facts
+%
+Bruce Schneier found a loophole in the LaMacchia Loophole. - Schneier Facts
+%
+Bruce Schneier found the inverse of the constant zero function. - Schneier Facts
+%
+Bruce Schneier fully discloses his own vulnerabilities: none. - Schneier Facts
+%
+Bruce Schneier generated his RSA key with the two largest prime numbers. - Schneier Facts
+%
+Bruce Schneier gets the jokes in the Voynich MS. - Schneier Facts
+%
+Bruce Schneier got a perfect score on his comp-sci degree. Just by writing Bruce Schneier for every answer. - Schneier Facts
+%
+Bruce Schneier had a 3-way with Alice and Bob. - Schneier Facts
+%
+Bruce Schneier had a Diffie-Hellman key exchange with Eve - and she absolutely loved every bit of it - Schneier Facts
+%
+Bruce Schneier has a life. Not like you all NERDS. - Schneier Facts
+%
+Bruce Schneier has already created a cryptographic scheme which cannot be broken via brute force even by a computer consisting of all the matter in the universe, operating at maximum theoretical efficiency for the entire lifetime of the universe. He uses it to hide spoilers in his Usenet postings. - Schneier Facts
+%
+Bruce Schneier has already solved the Goldbach Conjecture.  He just enjoys watching us try. - Schneier Facts
+%
+Bruce Schneier has an answer for the Cosmic AC - Schneier Facts
+%
+Bruce Schneier has an Olympic-sized entropy pool. - Schneier Facts
+%
+Bruce Schneier has a &quot;compsci 100 life&quot; tatoo on his back. - Schneier Facts
+%
+Bruce Schneier has a secret love child with Carol AND Alice. - Schneier Facts
+%
+Bruce Schneier has a set of SSH Bump Keys. - Schneier Facts
+%
+Bruce Schneier has a tattoo of the value of the Ramsey number R(5,5). - Schneier Facts
+%
+Bruce Schneier has built a non-deterministic Turing machine, so he doesn't care whether P=NP. - Schneier Facts
+%
+Bruce Schneier has devised an encryption algorithm for voting machines that, in 2008, will simultaneously guarantee integrity, availability, confidentiality, traceability, and non-repudiation, with the small side effect that Ed Felten and Avi Ruben will be elected president and vice president, respectively, of the Society for Reintegration of Cantaloupes. - Schneier Facts
+%
+Bruce Schneier has found SHA-512 preimages of all these facts. - Schneier Facts
+%
+Bruce Schneier has memorized the Debian private keys - all 262,144 of them. - Schneier Facts
+%
+Bruce Schneier has solved the Travelling Salesman problem in O(1) time, but hasn't published it because he doesn't like salesmen. - Schneier Facts
+%
+Bruce Schneier has the body of a model.  A threat model.  - Schneier Facts
+%
+Bruce Schneier has to give his neurologist a passphrase before he could read Bruce's MRI. - Schneier Facts
+%
+Bruce Schneier implanted the passphrase to your private key into your brain before you typed it - Schneier Facts
+%
+Bruce Schneier instantly knows the amount of Jelly Beans in a jar. - Schneier Facts
+%
+Bruce Schneier intercepts all your internal monologues by a man-in-the-middle attack. - Schneier Facts
+%
+Bruce Schneier invented his own numeral system with base infinity so he can count to infinity with only one digit. - Schneier Facts
+%
+Bruce Schneier is able to read every Unlambda program. - Schneier Facts
+%
+Bruce Schneier is also an accomplished children's author. He wrote the famous childhood crypto book, &quot;One Fish, Twofish, Red Fish, Blowfish&quot;. - Schneier Facts
+%
+Bruce Schneier is always the man in the middle. - Schneier Facts
+%
+Bruce Schneier is an asshole. - Schneier Facts
+%
+Bruce Schneier is a proof that one way functions do not exist. - Schneier Facts
+%
+Bruce Schneier is chock full of midichlorians. - Schneier Facts
+%
+Bruce Schneier is computationally infeasible. - Schneier Facts
+%
+Bruce Schneier is hidden in your markov model - Schneier Facts
+%
+Bruce Schneier is immune to birthday attacks - no children are born on his birthday to avoid collisions. - Schneier Facts
+%
+Bruce Schneier is Knuth's homeboy. - Schneier Facts
+%
+Bruce Schneier is not balding, you just can't see the encrypted portions of his hair. - Schneier Facts
+%
+Bruce Schneier is not only the man-in-the-middle, he's at both ends and has wiretaps on Alice, Bob, Carol and Dave. - Schneier Facts
+%
+Bruce Schneier isn't fooled by decoy states. - Schneier Facts
+%
+Bruce Schneier isn't saying what you think he's saying. - Schneier Facts
+%
+Bruce Schneier is the Bombe - Schneier Facts
+%
+Bruce Schneier is the guy that put Stephen Hawking in that wheelchair. - Schneier Facts
+%
+Bruce Schneier is the ideal man. Alice loves him; Bob fears him; Charlie wants to be him. - Schneier Facts
+%
+Bruce Schneier is the reason that 57 isn't prime. - Schneier Facts
+%
+Bruce Schneier is the root of all certificates. - Schneier Facts
+%
+Bruce Schneier is the seed for your random number generator. - Schneier Facts
+%
+Bruce Schneier keeps constant time. - Schneier Facts
+%
+Bruce Schneier killed Eve and Mallory with a birthday attack! - Schneier Facts
+%
+Bruce Schneier knew you would read this. - Schneier Facts
+%
+Bruce Schneier knows a deterministic algorithm to generate non-pseudo random numbers without need of an entrophy source. - Schneier Facts
+%
+Bruce Schneier knows Alice and Bob's shared secret. - Schneier Facts
+%
+Bruce Schneier knows at least 0x09f911029d74e35bd84156c5635688c0 other ways to crack HD-DVD encryption.  - Schneier Facts
+%
+Bruce Schneier knows Chuck Norris' private key. - Schneier Facts
+%
+Bruce Schneier knows how to generate a digital signature. Anyone's. - Schneier Facts
+%
+Bruce Schneier, knows if P equals NP. - Schneier Facts
+%
+Bruce Schneier knows J. Random, and where he lives. - Schneier Facts
+%
+Bruce Schneier knows rather a lot about security. And, y'know, like cryptostuff and such. - Schneier Facts
+%
+Bruce Schneier knows the cardinality of &quot;the set of all sets except for the set itself&quot;. - Schneier Facts
+%
+Bruce Schneier knows the last digit of pi. He won't say it because it's considered a matter of national security. - Schneier Facts
+%
+Bruce Schneier knows the secret formula for Coca-Cola. - Schneier Facts
+%
+Bruce Schneier knows the state of schroedinger's cat - Schneier Facts
+%
+Bruce Schneier knows the Universe's random seed. - Schneier Facts
+%
+Bruce Schneier knows Victoria's Secret - Schneier Facts
+%
+Bruce Schneier knows when you have pushed to the front of his book signing queue at InfoSecurity London 2007 and will send you to the back of the line. - Schneier Facts
+%
+Bruce Schneier knows when your objects will be garbage-collected. - Schneier Facts
+%
+Bruce Schneier knows where Carmen Sandiego is. - Schneier Facts
+%
+Bruce Schneier knows where Grigori Perelman is. - Schneier Facts
+%
+Bruce Schneier knows who the Anonymous Coward is - Schneier Facts
+%
+Bruce Schneier knows you are reading this. - Schneier Facts
+%
+Bruce Schneier knows your password before you do. - Schneier Facts
+%
+Bruce Schneier knows your private key. - Schneier Facts
+%
+Bruce Schneier loves women with extra padding. - Schneier Facts
+%
+Bruce Schneier made Bell-LaPadula do a brutal doodle. - Schneier Facts
+%
+Bruce Schneier makes abstract algebra look like elementary algebra. - Schneier Facts
+%
+Bruce Schneier makes a mean Bearnaise sauce. But you need a password to access it.  - Schneier Facts
+%
+Bruce Schneier memorizes his one time pads - Schneier Facts
+%
+Bruce Schneier minds his p's and q's, and he minds your p's and q's, too. - Schneier Facts
+%
+Bruce Schneier moonlights as an immunologist, administering SQL injections to badly written websites. ';--Not this one :) - Schneier Facts
+%
+Bruce Schneier mounts chosen-ciphertext attacks without choosing the ciphertext - Schneier Facts
+%
+Bruce Schneier mounts side-channel attacks through the front channel - Schneier Facts
+%
+Bruce Schneier never gets a speeding ticket because the camera manufacturers don't want to have to show him their source code in court. - Schneier Facts
+%
+Bruce Schneier never gets picked for a random search at the airport. - Schneier Facts
+%
+Bruce Schneier obtained his legendary cryptoanalytic skills through a deal with the devil. He then proceeded to encrypt the devil's personal information and barter the plaintext for his soul. - Schneier Facts
+%
+Bruce Schneier once beat an asymmetric cipher into symmetry. - Schneier Facts
+%
+Bruce Schneier once broke AES using nothing but six feet of rusty barbed wire, a toothpick, and the front axle from a 1962 Ford Falcon. - Schneier Facts
+%
+Bruce Schneier once compressed a single bit of information to half its size. - Schneier Facts
+%
+Bruce Schneier once could not decrypt something. Then he woke up. - Schneier Facts
+%
+Bruce Schneier once decrypted a box of AlphaBits. - Schneier Facts
+%
+Bruce Schneier once found the inverse of a trapdoor function counting only on the fingers of one hand - Schneier Facts
+%
+Bruce Schneier once found three distinct natural number divisors of a prime number. - Schneier Facts
+%
+Bruce Schneier once gave a roundhouse kick to the Internet. The backbone collapsed. - Schneier Facts
+%
+Bruce Schneier once had a sperm count but the results were random each time they checked it. - Schneier Facts
+%
+Bruce Schneier once killed a man using only linear cryptanalysis. - Schneier Facts
+%
+Bruce Schneier once proved the infinitude of twin primes -- by enumeration. - Schneier Facts
+%
+Bruce Schneier once seeded a random number generator with the last output. - Schneier Facts
+%
+Bruce Schneier only smiles when he finds an unbreakable cryptosystem. Of course, Bruce Schneier never smiles. - Schneier Facts
+%
+Bruce Schneier only uses condoms with 256-bit protection. - Schneier Facts
+%
+Bruce Schneier owns a cesium-based atomic clock. It has a radio function and a snooze button. - Schneier Facts
+%
+Bruce Schneier owns a chicken that lays scrambled eggs.  Whenever he wants a hard-boiled egg, he just unscrambles one. - Schneier Facts
+%
+Bruce Schneier PGP signs his grocery lists so that he can detect if someone has tampered with his milk. - Schneier Facts
+%
+Bruce Schneier puts his pants on in constant time... no matter how many legs he has. - Schneier Facts
+%
+Bruce Schneier puts the AES in asskicking. - Schneier Facts
+%
+Bruce Schneier puts the &quot;cry&quot; in &quot;cryptography&quot;. - Schneier Facts
+%
+Bruce Schneier reads RFID cards with the knuckles of his clenched fist. - Schneier Facts
+%
+Bruce Schneier reads Slashdot with an oscilloscope. - Schneier Facts
+%
+Bruce Schneier reads the &quot;Voynich Manuscript&quot; as a bedtime story. - Schneier Facts
+%
+Bruce Schneier refers to covert channels as overt channels. - Schneier Facts
+%
+Bruce Schneier rounds to infinity. - Schneier Facts
+%
+Bruce Schneier's abs are NP-hard. - Schneier Facts
+%
+Bruce Schneier's anti-virus is so good he hasn't had a cold since he was 12. - Schneier Facts
+%
+Bruce Schneier's Birthday collides with nobodys - Schneier Facts
+%
+Bruce Schneier's cardinality is Aleph 0.5; regardless he proved the continuum hypothesis true. - Schneier Facts
+%
+Bruce Schneier's car is powered by Snake Oil instead of fossil fuels. - Schneier Facts
+%
+Bruce Schneier's code doesn't have parameters -- it has arguments. and it always wins them. - Schneier Facts
+%
+Bruce Schneier's cryptographic know-how can't even fit in a ZFS filesystem. - Schneier Facts
+%
+Bruce Schneier's discrete logarithms are uncountable and continuous - Schneier Facts
+%
+Bruce Schneier's DNA is a secure platform and cannot be cloned. - Schneier Facts
+%
+Bruce Schneier's doorlock has 4096 tumblers - Schneier Facts
+%
+Bruce Schneier's earliest childhood memory is encrypted. - Schneier Facts
+%
+Bruce Schneier's ECG ist the perfect random number generator.  - Schneier Facts
+%
+Bruce Schneiers Erdös Number is smaller than zero. - Schneier Facts
+%
+Bruce Schneier served as the inspiration for Cirque du Soleil's next show, &quot;Beyond Fear&quot;, which will feature acrobats interpreting encryption algorithms and public and private key exchange as performance art; while the torrid yet tender love triangle between the clowns Alice, Bob and Eve plays out in the background. Fireworks. Giant squids. Soundtrack by Rammstein. What's not to like? - Schneier Facts
+%
+Bruce Schneier's firewall is so good, that his local fire department went out of business. - Schneier Facts
+%
+Bruce Schneier's first childhood pet was a squeamish ossifrage. - Schneier Facts
+%
+Bruce Schneier's first pet name, mother's maiden name and all other answers to his secret questions are random 1024 byte blocks. - Schneier Facts
+%
+Bruce Schneier's first program was encrypt world. - Schneier Facts
+%
+Bruce Schneier's fists violate the anti-circumvention clause of the Digital Millennium Copyright Act. - Schneier Facts
+%
+Bruce Schneier shaves with Occam's razor. - Schneier Facts
+%
+Bruce Schneier's house has no back door. - Schneier Facts
+%
+Bruce Schneier's IQ is null, aleph null, to be exact. - Schneier Facts
+%
+Bruce Schneier sits at the top of the arithmetical hierarchy. - Schneier Facts
+%
+Bruce Schneier's large hadron collider is never out of commission. - Schneier Facts
+%
+Bruce Schneier slashdotted slashdot. - Schneier Facts
+%
+Bruce Schneier's mail server only sends him the emails' hashes, just to make things a little more interesting for him. - Schneier Facts
+%
+Bruce Schneier's mother's maiden name is a large prime number - Schneier Facts
+%
+Bruce Schneier's name appeared in EBCDIC in the output of /dev/random every time there was a full moon.  Even after they changed the RNG algorithm. - Schneier Facts
+%
+Bruce Schneier's name is an anagram of &quot;secure crib hen&quot;. - Schneier Facts
+%
+Bruce Schneier's name is encoded in Linear A on ancient Minoan buildings. - Schneier Facts
+%
+Bruce Schneier sneers and solves Gödel's incompleteness theorems. - Schneier Facts
+%
+Bruce Schneier sniffs quantum cryptographic traffic without detection. - Schneier Facts
+%
+Bruce Schneier solved the two envelope paradox by taking both. - Schneier Facts
+%
+Bruce Schneier's online purchases are so secure, his shopping cart is an M-1 tank. - Schneier Facts
+%
+Bruce Schneier's passphrase is used to etch diamonds - Schneier Facts
+%
+Bruce Schneier's password has so much entropy, that gzipping it results in a stream sixty four times as long.  And yet he can type it with a single roundhouse kick to the keyboard. - Schneier Facts
+%
+Bruce Schneier speaks fluent Navajo. - Schneier Facts
+%
+Bruce Schneier's phone number is a 200 digit prime - Schneier Facts
+%
+Bruce Schneiers phonenumber is  a+b*i, where a = e and b = pi. It is actually possible to dial this number on a normal phone, but he doesn't get many calls. - Schneier Facts
+%
+Bruce Schneier's p is irrational, and his q is imaginary. - Schneier Facts
+%
+Bruce Schneier's private key is so strong that he doesn't even hide it -- if you saw it, you'd die before you could use it. - Schneier Facts
+%
+Bruce Schneier's PRNG is truly random, but he can predict its outcome too. - Schneier Facts
+%
+Bruce Schneier's programs aren't threaded; they're chained and padlocked. - Schneier Facts
+%
+Bruce Schneier's public and private keys are known as &quot;Law&quot; and &quot;Order.&quot; - Schneier Facts
+%
+Bruce Schneier's secure handshake is so strong, you won't be able to exchange keys with anyone else for days. - Schneier Facts
+%
+Bruce Schneier's skin has no pores. Pores are vulnerabilities. - Schneier Facts
+%
+Bruce Schneier's social security number is a Sophie Germain prime number having a reciprocal generating an infinite stream of pseudorandom numbers. - Schneier Facts
+%
+Bruce Schneier's tears can burn holes through an OpenBSD firewall.  Lucky for us, Bruce Schneier never cries. - Schneier Facts
+%
+Bruce Schneier stole my bike. - Schneier Facts
+%
+Bruce Schneier's two-factor authentication consists of his left and right fists. - Schneier Facts
+%
+Bruce Schneier's Twofish algorithm has 16 rounds, but he always gets a knockout in the first. - Schneier Facts
+%
+Bruce Schneier's wedding invitations included instructions for participating in a cryptographically secure RSVP protocol. - Schneier Facts
+%
+Bruce Schneier's wedding ring is a Mobius ring - Schneier Facts
+%
+Bruce Schneier's work isn't peer reviewed. He has no peers. - Schneier Facts
+%
+Bruce Schneier takes no prisoners, so there never is a dilemma - Schneier Facts
+%
+Bruce Schneier tampers with tamperproof hardware. - Schneier Facts
+%
+Bruce Schneier tapdances in Morse Code. - Schneier Facts
+%
+Bruce Schneier taught Chuck Norris how to divide by zero as they stood silent in an elevator. - Schneier Facts
+%
+Bruce Schneier taught his dog to do a secure handshake - Schneier Facts
+%
+Bruce Schneier taunts potential crackers with the following anagram of his name:  Nice, cher rubes. - Schneier Facts
+%
+Bruce Schneier the Ladykiller: Rot13( &quot;Bruce Schneier&quot; ) is an anagram for &quot;Approve her fur&quot;! - Schneier Facts
+%
+Bruce Schneier thinks the movie &quot;Pi&quot; is a documentary. - Schneier Facts
+%
+Bruce Schneier ties his shoes with a Gordian Knot - Schneier Facts
+%
+Bruce Schneier turns snake oil into biodiesel in his garage. - Schneier Facts
+%
+BRUCE SCHNEIER understands that all finite sets are countable , but not all countable sets are finite. - Schneier Facts
+%
+Bruce Schneier used to shave with Occam's razor, but decided growing a manly beard was simpler. - Schneier Facts
+%
+Bruce Schneier uses a different salt for his soup everyday. - Schneier Facts
+%
+Bruce Schneier uses a private NRO satellite to see if - Schneier Facts
+%
+Bruce Schneier uses a trinary CPU in his workstation. - Schneier Facts
+%
+Bruce Schneier uses a variation of the sha1 algorithm to drive his car, which is why he never has collisions. - Schneier Facts
+%
+Bruce Schneier uses Jimmy Hoffa's watch as a token for second-factor authentication. - Schneier Facts
+%
+Bruce Schneier uses numbers out of a finite, uncountable set in his passphrases. - Schneier Facts
+%
+Bruce Schneier was already bored of people suggesting &quot;Bruce Schneier knows what my suggestion is&quot; before anyone first viewed this website. - Schneier Facts
+%
+Bruce Schneier was born with the Phaistos Disk in his fist. - Schneier Facts
+%
+Bruce Schneier wasn't born, he decrypted his way out of the womb. - Schneier Facts
+%
+Bruce Schneier was only allowed to view the Kryptos sculpture at Langley for 1 second, in order not to spoil the fun other cryptographers. It was 0.9 seconds too much. - Schneier Facts
+%
+Bruce Schneier was the one who cut the Gordian Knot; as a sign of good faith (and because he was the one to tie it in the first place) he gave Alexander the Great the kingship. - Schneier Facts
+%
+Bruce Schneier was to star in a movie called &quot;S-boxes on a plane&quot; but the studio feared it would be too scary for the audience, so it went a different direction.  - Schneier Facts
+%
+Bruce Schneier watches Blu-ray movies by looking at the discs. - Schneier Facts
+%
+Bruce Schneier whistles white noise. - Schneier Facts
+%
+Bruce Schneier won the coin toss between Bill Hewlett and Dave Packard. - Schneier Facts
+%
+Bruce Schneier writes his books and essays by generating random alphanumeric text of an appropriate length and then decrypting it. - Schneier Facts
+%
+Bruce Schneier writes his personal journal in Linear A. - Schneier Facts
+%
+Bruce Schneier wrote Blowfish in Malbolge.  - Schneier Facts
+%
+Bruce Schneier wrote the random number generator used to generate thermal noise - Schneier Facts
+%
+Bruce Sort: 1. Pick an element, 2. Append it to the result array, 3. Repeat for other elements. - Schneier Facts
+%
+Bruce Sort (in-place version): 1. Pick two elements,   - Schneier Facts
+%
+Bruce uses Turing tape as toilet paper. - Schneier Facts
+%
+Can Bruce Schneier cypher something that not even He can decypher? Of course he can, and he can decypher it too. - Schneier Facts
+%
+Characters in The Matrix could &quot;see&quot; through the katakana text, but Schneier watched the whole film by decrypting the CSS for his DVD player in realtime.  It still sucked. - Schneier Facts
+%
+Compilers don't warn Bruce Schneier, Bruce Schneier warns compilers. - Schneier Facts
+%
+Consider an arbitrary stochastic variable. Bruce Schneier will have an effect on its outcome.  - Schneier Facts
+%
+Contrary to the popular belief, Ali Baba didn't say &quot;Open, Sesame&quot; to open his magic cave. He only had to say &quot;Bruce Schneier&quot;. - Schneier Facts
+%
+cryptographically secure (adj): 1.  uninteresting to Bruce Schneier - Schneier Facts
+%
+Crytanalysis doesn't break cryptosystems. Bruce Schneier breaks cryptosystems. - Schneier Facts
+%
+Darth Vader doesn't know it, but Bruce Schneier is actually Luke's father. - Schneier Facts
+%
+Deep Blue couldn't beat Kasparov until Schneier pwned it. - Schneier Facts
+%
+Despite the stereotypical philosophies associated with having long hair, Bruce Schneier has never advocated smoking hashes unless they are reversible, in which case the maximum firepower as allowed by the second amendment is a constitutional right.  For PAIN. - Schneier Facts
+%
+Differential of the form BRUCE -&gt; SCHNEIER can be used to break any block cipher, regardless of it's number of rounds. - Schneier Facts
+%
+echo &quot;scale=72047;sqrt(2)&quot; | bc -l | tr 0-9 .enShciurB - Schneier Facts
+%
+Erwin Schrödinger had a mere cat; Bruce Schneier has a Bengal tiger. - Schneier Facts
+%
+Ever since solving the Riemann Hypothesis with a well-placed roundhouse kick, Bruce Schneier's only use for number field sieves are as tinfoil hats. - Schneier Facts
+%
+Every time Bruce Schneier smiles, an amateur cryptographer dies. - Schneier Facts
+%
+Every time Bruce Schneier speaks, a cryptographer dies. - Schneier Facts
+%
+Every time Bruce Schneier writes a fully general halt-checker, God kills a passenger pigeon.  This is why passenger pigeons are extinct. - Schneier Facts
+%
+Fermat actually had some room in the margin, but he was afraid of Bruce Schneier. - Schneier Facts
+%
+For a woman to be impregnated by Bruce Schneier, she must decrypt his sperm with a 128-bit blowjob. - Schneier Facts
+%
+For Bruce Schneier, all zeros of the Riemann zeta function are trivial. - Schneier Facts
+%
+For Bruce Schneier, quanta only have one state : afraid. - Schneier Facts
+%
+For Bruce Schneier, SHA-1 is merely a compression algorithm. - Schneier Facts
+%
+Generating driving directions to Bruce Schneier's house is an NP-Complete problem. - Schneier Facts
+%
+Geologists recently discovered that &quot;earthquakes&quot; are nothing more than Bruce Schneier and Chuck Norris communicating via a roundhouse kick-based cryptosystem. - Schneier Facts
+%
+God does not play dice with the universe. That's Bruce Schneier's job. - Schneier Facts
+%
+Hashes collide because they're swerving to avoid Bruce Schneier. - Schneier Facts
+%
+Heisenberg's Uncertainty Principle doesn't protect your qubits from Bruce Schneier. Bruce knows with certainty. - Schneier Facts
+%
+Humboldt squids have sensors capable of detecting clothing worn by Bruce Schneier at 800 yards - to trigger their flight response. - Schneier Facts
+%
+IBM's 'Big Blue' was really just Bruce Schneier in a metal box. - Schneier Facts
+%
+I don't bother with WEP or WPA, I just got Bruce to autograph my wireless access point. - Schneier Facts
+%
+If at first you don't succeed at breaking a cipher, you're not Bruce Schneier. - Schneier Facts
+%
+If Bruce ever appears to do something sub-optimally--watch out! He knows the true lower bound and enjoys watching your feeble attempts to find it. - Schneier Facts
+%
+If Bruce Schneier entangles two quantum particles, you can bet your seet a** that they will stay entangled. - Schneier Facts
+%
+If Bruce Schneier gives a single monkey a typewriter it will immediately, unprompted, and perfectly accurately, type out the complete works of Shakespeare. - Schneier Facts
+%
+If Bruce Schneier had designed the Caesar cipher, Caesar would still be alive today. - Schneier Facts
+%
+If Bruce Schneier made laws nobody could break them. - Schneier Facts
+%
+If Bruce Schneier multiplies two primes, the product is prime. - Schneier Facts
+%
+If Bruce Schneier rot-13s a plaintext, it cannot be broken by applying rot-13 again. - Schneier Facts
+%
+If Bruce Schneier ruled the world, it would be a cypher place. - Schneier Facts
+%
+If Bruce Schneier wants your plaintext, he'll just squeeze it out of the ciphertext using his barehands - Schneier Facts
+%
+If Bruce Schneier was a bacteria, he'd be a virulent form of Cryptosporidia. - Schneier Facts
+%
+If Bruce Schneier were a protocol, he'd be complex, but not unnecessarily so. - Schneier Facts
+%
+If Leonardo had listened to Bruce's recommendations, Dan Brown would still be living in poverty. - Schneier Facts
+%
+If the Riemann Hypothesis had been first studied by Bruce Schneier, we would call it the Schneier Fact. - Schneier Facts
+%
+If the Schneier were an unit of measure, with 1 Schneier meaning &quot;as secure as Bruce Schneier&quot;, then Bruce Schneier would be worth 4.3 Schneiers. - Schneier Facts
+%
+If we built a Dyson sphere around Bruce Schneier and captured all of his energy for 2 months, without any loss, we could power an ideal computer running at 3.2 Kelvin to count up to 2^256. This strongly implies that not only can Bruce Schneier brute-force attack 256-bit keys, but that he is built of something other than matter and occupies something other than space. - Schneier Facts
+%
+If you manage to steal Bruce Schneier's identity, you become the new Bruce Schneier. - Schneier Facts
+%
+If you print the first 3,145,728 digits of Pi, your printer will print an autographed 8-bit, 3.1 megapixel photo of Bruce Schneier. - Schneier Facts
+%
+If you use the digits of Pi to generate a visual image, it draws a picture of Bruce Schneier. - Schneier Facts
+%
+If you want to contact Bruce Schneier, just type his name into your shell prompt.  - Schneier Facts
+%
+In 1987 a woman sued Bruce Schneier for fatherhood, the DNA test never came back because they never managed to decipher his DNA. - Schneier Facts
+%
+In a fight between Ron Rivest and Adi Shamir, the winner would be Bruce Schneier. - Schneier Facts
+%
+In an effort to better mankind, Bruce Schneier traveled back in time and fathered Dennis Ritchie, Brian Kernighan, Larry Wall, Richard Stevens, and the Arpanet. - Schneier Facts
+%
+In Bruce Schneier's hands, ROT-13 is provably secure. - Schneier Facts
+%
+In Bruce we trust; all others must submit an X.509 certificate. - Schneier Facts
+%
+I once shook Bruce Schneier's hand at a conference, and now my palm activates RFID card readers. - Schneier Facts
+%
+ITAR prevents Bruce Schneier from travelling abroad, even though the restrictions on the export of strong crypto have been lifted. - Schneier Facts
+%
+It has recently been discovered that every possible hashing algorithm produces the same value for the phrase &quot;Bruce Schneier&quot; -- Bruce Schneier. - Schneier Facts
+%
+It is a very bad idea to stare into a telnet window and say &quot;Bruce Schneier&quot; three times. - Schneier Facts
+%
+It is impossible to hide information from Bruce Schneier. Not even by destroying it. - Schneier Facts
+%
+It is thought that Bruce Schneier lives on a hidden sub-basement level deep under Fort Meade. - Schneier Facts
+%
+It's often misquoted, but when Bruce Schneier killed Julius Caesar for promoting weak cryptography he actually said, &quot;Et tu, Bruce?&quot; - Schneier Facts
+%
+It's widely believed that if you use &quot;Schneier&quot; as your password, your account cannot be hacked. This is of course only mostly true -- Bruce Schneier can always hack your account. - Schneier Facts
+%
+I wear Bruce Schneier brand underpants to protect me from binarysexuals - Schneier Facts
+%
+Johnny can't encrypt because Bruce Schneier likes it that way. - Schneier Facts
+%
+Just because something sounds like plaintext doesn't mean it is plaintext. Especially not if Bruce Schneier said it. - Schneier Facts
+%
+lolcats are Bruce Schneiers proof that steganography works. - Schneier Facts
+%
+Mathematicians recently developed an elementary proof for Fermat's Last Theorem. It was based on the Schneier Axiom, which reads: &quot;Bruce Schneier said so.&quot; - Schneier Facts
+%
+Most people salt their hash. Bruce salt and peppers his. - Schneier Facts
+%
+Most people use passwords. Some people use passphrases. Bruce Schneier uses an epic passpoem, detailing the life and works of seven mythical Norse heroes. - Schneier Facts
+%
+Mr. T pities the fool. Bruce Schneier just pities his data. - Schneier Facts
+%
+My firewall cannot block www.schneier.com. - Schneier Facts
+%
+Neo can see the code, but he cannot see Bruce Schneier. - Schneier Facts
+%
+No subgroup is hidden from Bruce Schneier. - Schneier Facts
+%
+No TOR destinations are hidden from Bruce Schneier. - Schneier Facts
+%
+'NP' means 'No Problem' if you are Bruce Schneier. - Schneier Facts
+%
+Nuclear physicists at Fermilab were amazed to find that Bruce Schneier's internal clock is more reliable than the vibrations of a Cs-133 atom. - Schneier Facts
+%
+On Bruce Schneier's birthday, a person standing at the very center of Stonehenge casts a shadow in the shape of Bruce Schneier's PGP public key fingerprint. - Schneier Facts
+%
+Once Bruce Schneier was kidnapped and taken out of the country. His kidnappers got picked up and charged with a violation of US cryptography export laws. - Schneier Facts
+%
+Only Bruce Schneier is allowed to wear the &quot;I read the NSA's e-mail&quot; t-shirt. - Schneier Facts
+%
+Only Bruce Schneier knows which inodes are which on helix's filesystem. - Schneier Facts
+%
+Only Bruce Schneier will be able to decipher the steganographic payload hiding in this fact. - Schneier Facts
+%
+Only one security god has a surname with three adjacent vowels. - Schneier Facts
+%
+Others test numbers to see whether they are prime.  Bruce decides whether a number is prime. - Schneier Facts
+%
+Parallel lines meet at Bruce Schneier. - Schneier Facts
+%
+Perfect Forward Secrecy is when Bruce Schneier whispers something in your ear. - Schneier Facts
+%
+Period Three doesn't imply Chaos, it implies Bruce Schneier. - Schneier Facts
+%
+P = NP in Bruce Schneier's very presence. - Schneier Facts
+%
+Quantum cryptography exchanged the Heisenberg Uncertainty Principle for the Schneier Dead Moral Certainty Principle when Bruce Schneier came to town. - Schneier Facts
+%
+&quot;Anyone can create a security system that they themselves cannot break...except, of course, me.&quot; - Bruce Schneier - Schneier Facts
+%
+&quot;What hath Bruce Schneier wrought?&quot; is the plaintext of the first encrypted message ever transmitted. - Schneier Facts
+%
+&quot;When I wake up in the morning I piss cryptographic excellence.&quot; - Bruce Schneier - Schneier Facts
+%
+Radia Perlman may be the mother of the Internet, but Bruce Schnier is the mutha of the Internet. - Schneier Facts
+%
+Regardless of his Crypto Demi-God status, his family still call him Bruce - Schneier Facts
+%
+Regardless of their length, all passwords are vulnerable to a Bruce-force attack. - Schneier Facts
+%
+Remember - if you ever lose your password, you can still ask Bruce Schneier - Schneier Facts
+%
+Ron Rivest wears Bruce Schneier pajamas. - Schneier Facts
+%
+Santa Clause doesn't know if Bruce Schneier has been good or bad - Schneier Facts
+%
+Schneier has no diseases, but he isn't vaccinated. Injection doesn't work with him. - Schneier Facts
+%
+Schneier knows if Reiser did it. - Schneier Facts
+%
+Science is defined as mankinds futile attempt at learning Bruce Schneiers private key - Schneier Facts
+%
+Setting SSID of an open Wi-Fi network to &quot;bruceschneier&quot; makes it completely secure. - Schneier Facts
+%
+SHA = &quot;Schneier has access&quot; - Schneier Facts
+%
+Shor's algorithm fails for Bruce Schneier's composites. - Schneier Facts
+%
+Signals from Bruce Schneier's brain to his muscles are protected by 256bit Twofish - Schneier Facts
+%
+sin(1/x) is uniformly continuous. Just that Bruce Schneier hasn't published the delta yet. - Schneier Facts
+%
+Some say that if you manage to get Bruce Schneier's autograph on your protocol specification, it will succeed in every formal verification tool. - Schneier Facts
+%
+Some say the holy grail was a cup, while others believe it to be the bloodline of Jesus. - Schneier Facts
+%
+SSL is invulnerable to man-in-the-middle attacks. Unless that man is Bruce Schneier. - Schneier Facts
+%
+Stephen Hawking changed his opinion on the information paradox when he realized that not even black holes can hide information from Bruce Schneier. - Schneier Facts
+%
+Strong cryptography does not exist for Bruce Schneier. There is only weak and less weak cryptography. - Schneier Facts
+%
+Sweeping NSA reforms will soon require all employees to grow a Bruce Schneier beard. - Schneier Facts
+%
+The back EMF coming from Bruce's house is cleaner than - Schneier Facts
+%
+The birthday referred to in the 'Birthday Attack' is Bruce Schneier's. - Schneier Facts
+%
+The decimal expansion of PI somewhere contains &quot;666BRUCESCHNEIER666&quot;, but only Bruce Schneier knows where. - Schneier Facts
+%
+The Delorean car in Back To The Future was Bruce Schneier's first car.  He gave it as a gift to Robert Zemeckis for the film. - Schneier Facts
+%
+The Dining Cryptographers always wait until Bruce Schneier has been served. - Schneier Facts
+%
+The enemy only knows the system because Bruce Schneier wants him to know the system. - Schneier Facts
+%
+The fillings in Bruce Schneier's teeth can read the data from your RFID passport. - Schneier Facts
+%
+The final Beale Cipher, written 175 years ago, detailing the rightful owners of a cache of gold, has just two words in its plaintext: Bruce Schneier. - Schneier Facts
+%
+The halting problem doesn't apply to Bruce Schneier. Loops terminate when he tells them to. - Schneier Facts
+%
+The last cryptologist who questioned Bruce Schneier was found floating face down in his own entropy pool. - Schneier Facts
+%
+The last person to attempt to steal Bruce Schneier's identity lost his memory and has never recovered. - Schneier Facts
+%
+The nuclear launch codes held by the President of the United States are secured by an unbreakable system: a plain brown envelope with a picture of Bruce Schneier on the flap. - Schneier Facts
+%
+The only fully secure symmetric cryptosystem is Bruce Schneier looking in a mirror. - Schneier Facts
+%
+The only reason the Etruscan incriptions haven't been decyphered is because Bruce Schneier hasn't been bored enough to take a look. - Schneier Facts
+%
+The output of Bruce Schneier's pseudorandom generator follows no describable pattern and cannot be compressed. - Schneier Facts
+%
+The output of echo &quot;Bruce Schneier&quot; | md5sum is NaN and the system crashes calculating the digest. - Schneier Facts
+%
+The Phaistos Disc had a hieroglyph that translates to &quot;Bruce Schneier&quot;. - Schneier Facts
+%
+The phonograph record included on the Voyager probe contains a hidden watermark inserted by Bruce Schneier. - Schneier Facts
+%
+There are no composite numbers. Only prime numbers Bruce has broken into smaller pieces. - Schneier Facts
+%
+There are no finite state machines. There are only a series of states that Bruce Schneier allows to exist. - Schneier Facts
+%
+There are no prime numbers, just numbers Bruce Schneier hasn't bothered to factor yet. - Schneier Facts
+%
+There are no prime numbers. Only numbers that Bruce Schneier does not want you to factor. - Schneier Facts
+%
+There are no such thing as Carmichael numbers, only primes that Bruce Schneier has beaten factors into.  - Schneier Facts
+%
+There are two kinds of security, the one that keeps your sister out, the one that keeps the government out and the one that keeps Bruce Schneier out. - Schneier Facts
+%
+The reason why BSDs are now the most secure OSes is that BSD stands for &quot;Bruce Schneier Debugged it&quot; - Schneier Facts
+%
+There is an otherwise featureless big black computer in Ft. Meade that has a single dial with three settings: Off, Standby, and Schneier. - Schneier Facts
+%
+There is no chin behind Bruce Schneier's beard. There is only another pseudorandom number generator and he's gonna use it to encrypt your face. - Schneier Facts
+%
+There is no Information Theory. Just data that Bruce Schneier allows to be quantified and transmitted on a channel. - Schneier Facts
+%
+There is no protocol to play Mental Poker that prevents Bruce Schneier keeping aces up his sleeve. - Schneier Facts
+%
+There is no secure e-commerce - only stuff Bruce Schneier doesn't want. - Schneier Facts
+%
+There is no such thing as security by obscurity, but only because there is no such thing as obscurity.  Bruce Schneier can always see you. - Schneier Facts
+%
+The set of Bruce Schneier's weaknesses is a mathematical constant. It is represented by the symbol Ø. - Schneier Facts
+%
+The spacing between Bruce Schneiers ribs forms an Optimal Golomb Ruler. - Schneier Facts
+%
+The sum of the ASCII values of the characters in Bruce Schneier's passwords is always a prime number. - Schneier Facts
+%
+The tattoos on Bruce Schneier's fists say &quot;Alice&quot; and &quot;Bob&quot;.  You don't want to make him exchange keys over your face. - Schneier Facts
+%
+The TSA does not know how to open Bruce's luggage, - Schneier Facts
+%
+The universe exists because Bruce needed a reference platform - Schneier Facts
+%
+The universe was created to serve as Bruce Schneier's crib text. - Schneier Facts
+%
+This fact has been removed... by Bruce Schneier - Schneier Facts
+%
+Though a superhero, Bruce Schneier disdains the use of a mask or secret identity as 'security through obscurity'. - Schneier Facts
+%
+To describe the difficulty of cracking Bruce Schneier's cryptosystem, mathematicians use the term &quot;NP-Awesome.&quot; - Schneier Facts
+%
+Understand your enemy, and you will win half of the time.  Understand yourself, and you will win all of the time.  Even if you think you understand Bruce Schneier, you will still taste defeat. - Schneier Facts
+%
+Vs lbh nfxrq Oehpr Fpuarvre gb qrpelcg guvf, ur'q pehfu lbhe fxhyy jvgu uvf ynhtu. - Schneier Facts
+%
+When Bruce Schneier books all the rooms at Hilbert's Hotel (with a countable infinite number of rooms), &lt;i&gt;no-one else&lt;/i&gt; can book a room. - Schneier Facts
+%
+When Bruce Schneier calculates the square root of a negative number the result is real. - Schneier Facts
+%
+When Bruce Schneier clicks &quot;Random Fact&quot; the outcome is never random. - Schneier Facts
+%
+When Bruce Schneier counts, you can't predict the next number he's going to say. - Schneier Facts
+%
+When Bruce Schneier decided to factor 19, five volunteered twice; from fear.   - Schneier Facts
+%
+When Bruce Schneier decrypts the Da Vinci Code, the ending doesn't suck - Schneier Facts
+%
+When Bruce Schneier divides the circumference of a circle by the radius, the answer is rational. - Schneier Facts
+%
+When Bruce Schneier does a brute force search, it never needs to be exhaustive. - Schneier Facts
+%
+When Bruce Schneier does modulo arithmetic, there are no remainders. Ever. - Schneier Facts
+%
+When Bruce Schneier does &quot;security theatre&quot;, it wins every Tony award going. - Schneier Facts
+%
+When Bruce Schneier goes online, his computer doesn't connect to the Internet. The Internet connects to his computer. - Schneier Facts
+%
+When Bruce Schneier is taking a walk, try plotting his distance from his starting point up against time. The resulting function will be continuous, the arc-lentgh over any time interval will be infinite, and the function will be differentiable nowhere.  - Schneier Facts
+%
+When Bruce Schneier observes a quantum particle, it remains in the same state until he has finished observing it. - Schneier Facts
+%
+When Bruce Schneier plays Conway's Soldiers he gets all the checkers five places or more above the line. - Schneier Facts
+%
+When Bruce Schneier plays craps, if you record the result of each roll you get a duodecimal representation of your GPG private key. Every time. - Schneier Facts
+%
+When Bruce Schneier plays lotto, he doesn't guess. He determines. - Schneier Facts
+%
+When Bruce Schneier pre-computes S-box tables, he does it dynamically from the key... over breakfast. - Schneier Facts
+%
+When Bruce Schneier reads from his entropy pool the universe contracts - Schneier Facts
+%
+When Bruce Schneier signs a legal document it can no longer be compressed. - Schneier Facts
+%
+When Bruce Schneier skateboards he uses one time knee pads - Schneier Facts
+%
+When Bruce Schneier sleeps, he snores white noise. - Schneier Facts
+%
+When Bruce Schneier uses a hash function, there are no collisions. It's quite simple. The hash is not a finite number. - Schneier Facts
+%
+When Bruce Schneier uses double ROT13 encryption, the ciphertext is totally unbreakable. - Schneier Facts
+%
+When Bruce Schneier was a kid he would talk to his friends across the yard using tin cans connected by a string. The messages on that string were 4096-bit RSA encrypted. - Schneier Facts
+%
+When Bruce Schneier was born, the doctor slapped the security guard. - Schneier Facts
+%
+When calculating mathematical equations, if you just type &quot;Schneier&quot; as the answer, it will always be correct such as 2024 \ 6.626 x (10 -24) = schneier - Schneier Facts
+%
+When Curtis Cooper and Steven Boone discovered the 44th Mersenne prime, Bruce Schneier had to change the combination on his luggage. - Schneier Facts
+%
+When God needs a new secure certificate, he uses Bruce Schneier as the signing authority. - Schneier Facts
+%
+When he was three, Bruce Schneier built an Enigma machine out of Legos. - Schneier Facts
+%
+When the shop assistant dropped a pack of powdered sugar, Bruce Schneier burst into  - Schneier Facts
+%
+When the Zodiac Killer heard that Bruce Schneier was going to decrypt his messages, he turned himself in. - Schneier Facts
+%
+When transmitted over any socket, Bruce Schneier's public key causes libpcap to enter an infinite malloc loop. - Schneier Facts
+%
+When you email Bruce Schneier, you don't need to press &quot;send&quot;. - Schneier Facts
+%
+While boarding an aircraft, Bruce Schneier was &quot;randomly&quot; selected to be searched.  Bruce responded by proving - Schneier Facts
+%
+Whilst most blogs seem like meaningless drivel to you, Bruce Schneier can decode blog ciphers with his teeth and see the true hidden meaning.   - Schneier Facts
+%
+Whitfield Diffie and Martin Hellman use only their surnames out of fear of Bruce Schneier - Schneier Facts
+%
+Your sysadmin can reset your password. Bruce Schneier can reset your fingerprints. - Schneier Facts
+%
+When you're riding in a time machine way far into the future, don't stick your elbow out the window, or it'll turn into a fossil.
+			--Deep Thoughts, by Jack Handy
+%
+If you were a pirate, you know what would be the one thing that would really make you mad? Treasure chests with no handles. How the hell are you supposed to carry it?!
+			--Deep Thoughts, by Jack Handy
+%
+Better not take a dog on the space shuttle, because if he sticks his head out when you're coming home his face might burn up.
+			--Deep Thoughts, by Jack Handy
+%
+If you're a horse, and someone gets on you, and falls off, and then gets right back on you, I think you should buck him off right away.
+			--Deep Thoughts, by Jack Handy
+%
+If a kid asks where rain comes from, I think a cute thing to tell him is "God is crying." And if he asks why God is crying, another cute thing to tell him is "Probably because of something you did."
+			--Deep Thoughts, by Jack Handy
+%
+The first thing was, I learned to forgive myself. Then, I told myself, "Go ahead and do whatever you want, it's okay by me."
+			--Deep Thoughts, by Jack Handy
+%
+I remember how my Great Uncle Jerry would sit on the porch and whittle all day long. Once he whittled me a toy boat out of a larger toy boat I had. It was almost as good as the first one, except now it had bumpy whittle marks all over it. And no paint, because he had whittled off the paint.
+			--Deep Thoughts, by Jack Handy
+%
+If I ever get real rich, I hope I'm not real mean to poor people, like I am now.
+			--Deep Thoughts, by Jack Handy
+%
+I hope that after I die, people will say of me: "That guy sure owed me a lot of money."
+			--Deep Thoughts, by Jack Handy
+%
+Children need encouragement. So if a kid gets an answer right, tell him it was a lucky guess. That way, he develops a good, lucky feeling.
+			--Deep Thoughts, by Jack Handy
+%
+I can picture in my mind a world without war, a world without hate. And I can picture us attacking that world, because they'd never expect it.
+			--Deep Thoughts, by Jack Handy
+%
+It's easy to sit there and say you'd like to have more money. And I guess that's what I like about it. It's easy. Just sitting there, rocking back and forth, wanting that money.
+			--Deep Thoughts, by Jack Handy
+%
+I wish I would have a real tragic love affair and get so bummed out that I'd just quit my job and become a bum for a few years, because I was thinking about doing that anyway.
+			--Deep Thoughts, by Jack Handy
+%
+The most unfair thing about life is the way it ends. I mean, life is tough. It takes up a lot of your time. What do you get at the end of it? A death. What's that, a bonus? I think the life cycle is all backwards. You should die first, get it out of the way. Then you live in an old age home. You get kicked out when you're too young, you get a gold watch, you go to work. You work forty years until you're young enough to enjoy your retirement. You do drugs, alcohol, you party, you get ready for high school. You go to grade school, you become a kid, you play, you have no responsibilities, you become a little baby, you go back into the womb, you spend your last nine months warm, happy, and floating...you finish off as an orgasm.
+			--Deep Thoughts, by Jack Handy
+%
+The face of a child can say it all, especially the mouth part of the face.
+			--Deep Thoughts, by Jack Handy
+%
+To me, boxing is like a ballet, except there's no music, no choreography, and the dancers hit each other.
+			--Deep Thoughts, by Jack Handy
+%
+Remember, kids in the backseat cause accidents; accidents in the backseat cause kids.
+			--Deep Thoughts, by Jack Handy
+%
+"If you're a cowboy and you're dragging a guy behind your horse, I bet it would really make you mad if you looked back and the guy was reading a magazine."
+			--Deep Thoughts, by Jack Handy
+%
+"I think people tend to forget that trees are living creatures. They're sort of like dogs. Huge, quiet, motionless dogs, with bark instead of fur."
+			--Deep Thoughts, by Jack Handy
+%
+"I think my new thing will be to try to be a real happy guy. I'll just walk around being real happy until some jerk says something stupid to me."
+			--Deep Thoughts, by Jack Handy
+%
+"If you lived in the Dark Ages and you were a catapult operator, I bet the most common question people would ask is, 'Can't you make it shoot farther?' 'No, I'm sorry. That's as far as it shoots.' "
+			--Deep Thoughts, by Jack Handy
+%
+"Is there anything more beautiful than a beautiful, beautiful flamingo, flying across in front of a beautiful sunset? And he's carrying a beautiful rose in his beak, and also he's carrying a very beautiful painting with his feet. And also, you're drunk."
+			--Deep Thoughts, by Jack Handy
+%
+"What is it about a beautiful sunny afternoon, with the birds singing and the wind rustling through the leaves, that makes you want to get drunk?" "And after you're real drunk, maybe go down to the public park and stagger around and ask people for money, and then lay down and go to sleep."
+			--Deep Thoughts, by Jack Handy
+%
+"Here's a good thing to do if you go to a party and you don't know anybody: First take out the garbage. Then go around and collect any extra garbage that people might have, like a crumpled napkin, and take that out too. Pretty soon people will want to meet the busy garbage guy. "
+			--Deep Thoughts, by Jack Handy
+%
+"If you get invited to your first orgy, don't just show up nude. That's a common mistake. You have to let nudity 'happen.'"
+			--Deep Thoughts, by Jack Handy
+%
+"It takes a big man to cry, but it takes a bigger man to laugh at that man."
+			--Deep Thoughts, by Jack Handy
+%
+"One thing kids like is to be tricked. For instance, I was going to take my little nephew to Disneyland, but instead I drove him to an old burned-out warehouse. 'Oh, no,' I said. 'Disneyland burned down.' He cried and cried, but I think that deep down, he thought it was a pretty good joke. I started to drive over to the real Disneyland, but it was getting pretty late."
+			--Deep Thoughts, by Jack Handy
+%
+"Too bad you can't buy a voodoo globe so that you could make the earth spin real fast and freak everybody out."
+			--Deep Thoughts, by Jack Handy
+%
+"If you're a young Mafia gangster out on your first date, I bet it's real embarrassing if someone tries to kill you. "
+			--Deep Thoughts, by Jack Handy
+%
+"You know what's probably a good thing to hang on your porch in the summertime, to keep mosquitos away from you and your guests? Just a big bag full of blood."
+			--Deep Thoughts, by Jack Handy
+%
+"I guess the hard thing for a lot of people to accept is why God would allow me to go running through their yards, yelling and spinning around."
+			--Deep Thoughts, by Jack Handy
+%
+"Don't ever get your speedometer confused with your clock, like I did once, because the faster you go the later you think you are."
+			--Deep Thoughts, by Jack Handy
+%
+It makes me mad when people say I turned and ran like a scared rabbit. Maybe it was like an angry rabbit, who was going to fight in another fight, away from the first fight.
+			--Deep Thoughts, by Jack Handy
+%
+I wish outer space guys would conquer the Earth and make people their pets, because I'd like to have one of those little beds with my name on it.
+			--Deep Thoughts, by Jack Handy
+%
+I think a good product would be "Baby Duck Hat". It's a fake baby duck, which you strap on top of your head. Then you go swimming underwater until you find a mommy duck and her babies, and you join them. Then, all of a sudden, you stand up out of the water and roar like Godzilla. Man, those ducks really take off! Also, Baby Duck Hat is good for parties.
+			--Deep Thoughts, by Jack Handy
+%
+I remember that one fateful day when Coach took me aside. I knew what was coming. "You don't have to tell me," I said. "I'm off the team, aren't I?" "Well," said Coach, "you never were really ON the team. You made that uniform you're wearing out of rags and towels, and your helmet is a toy space helmet. You show up at practice and then either steal the ball and make us chase you to get it back, or you try to tackle people at inappropriate times." It was all true what he was saying. And yet, I thought something is brewing inside the head of this Coach. He sees something in me, some kind of raw talent that he can mold. But that's when I felt the handcuffs go on.
+			--Deep Thoughts, by Jack Handy
+%
+Maybe in order to understand mankind, we have to look at the word itself: "Mankind". Basically, it's made up of two separate words - "mank" and "ind". What do these words mean? It's a mystery, and that's why so is mankind.
+			--Deep Thoughts, by Jack Handy
+%
+Sometimes I think you have to march right in and demand your rights, even if you don't know what your rights are, or who the person is you're talking to. Then, on the way out, slam the door.
+			--Deep Thoughts, by Jack Handy
+%
+A man doesn't automatically get my respect. He has to get down in the dirt and beg for it. 
+			--Deep Thoughts, by Jack Handy
+%
+I guess I kinda lost control, because in the middle of the play I ran up and lit the evil puppet villain on fire. No, I didn't. Just kidding. I just said that to help illustrate one of the human emotions, which is freaking out. Another emotion is greed, as when you kill someone for money, or something like that. Another emotion is generosity, as when you pay someone double what he paid for his stupid puppet.
+			--Deep Thoughts, by Jack Handy
+%
+If you think a weakness can be turned into a strength, I hate to tell you this, but that's another weakness.
+			--Deep Thoughts, by Jack Handy
+%
+If life deals you lemons, why not go kill someone with the lemons (maybe by shoving them down his throat).
+			--Deep Thoughts, by Jack Handy
+%
+Why do there have to be rules for everything? It's gotten to the point that rules dominate just about every aspect of our lives. In fact, it might be said that rules have become the foot-long sticks of mankind.
+			--Deep Thoughts, by Jack Handy
+%
+To me, it's always a good idea to always carry two sacks of something when you walk around. That way, if anybody says, "Hey, can you give me a hand?," you can say, "Sorry, got these sacks."
+			--Deep Thoughts, by Jack Handy
+%
+I hate it when people say somebody has a "speech impediment" even if he does, because it could hurt his feelings. So instead, I call it a "speech improvement", and I go up to the guy and say, "Hey, Bob, I like your speech improvement." I think this makes him feel better.
+			--Deep Thoughts, by Jack Handy
+%
+I think there should be something in science called the "reindeer effect." I don't know what it would be, but I think it'd be good to hear someone say, "Gentlemen, what we have here is a terrifying example of the reindeer effect."
+			--Deep Thoughts, by Jack Handy
+%
+I think somebody should come up with a way to breed a very large shrimp. That way, you could ride him, then after you camped at night, you could eat him. How about it, science?
+			--Deep Thoughts, by Jack Handy
+%
+For mad scientists who keep brains in jars, here's a tip: Why not add a slice of lemon to each jar, for freshness.
+			--Deep Thoughts, by Jack Handy
+%
+I hope they never find out that lightning has a lot of vitamins in it, because do you hide from it or not?
+			--Deep Thoughts, by Jack Handy
+%
+If you had a school for professional fireworks people, I don't think you could cover fuses in just one class. It's just too rich a subject.
+			--Deep Thoughts, by Jack Handy
+%
+He was the kind of man who was not ashamed to show affection. I guess that's what I hated about him.
+			--Deep Thoughts, by Jack Handy
+%
+If you're a cowboy, and you're dragging a guy behind your horse, I bet it would really make you mad if you looked back and the guy was reading a magazine.
+			--Deep Thoughts, by Jack Handy
+%
+It makes me mad when people say I turned and ran like a scared rabbit. Maybe it was like an angry rabbit, who was going to fight in another fight, away from the first fight.
+			--Deep Thoughts, by Jack Handy
+%
+Why do the caterpillar and the ant have to be enemies? One eats leaves, and the other eats caterpillars. Oh, I see now.
+			--Deep Thoughts, by Jack Handy
+%
+Love can sweep you off your feet and carry you along in a way you've never known before. But the ride always ends, and you end up feeling lonely and bitter. Wait. It's not love I'm describing. I'm thinking of a monorail.
+			--Deep Thoughts, by Jack Handy
+%
+I bet it was pretty hard to pick up girls if you had the Black Death.
+			--Deep Thoughts, by Jack Handy
+%
+I wish I would have a real tragic love affair and get so bummed out that I'd just quit my job and become a bum for a few years, because I was thinking about doing that anyway.
+			--Deep Thoughts, by Jack Handy
+%
+What am I afraid of? I'll tell you: a feather. that's right, a feather. How could anyone be afraid of a feather, you say. That's an honest question, and I'll try to give it an honest answer. First of all, did I say it was a poison feather?
+			--Deep Thoughts, by Jack Handy
+%
+If you're a circus clown, and you have a dog that you use in your act, I don't think it's a good idea to also dress the dog up like a clown, because people see that and they think, "Forgive me, but that's just too much."
+			--Deep Thoughts, by Jack Handy
+%
+Whenever I hear the sparrow chirping, watch the woodpecker chirp, catch a chirping trout, or listen to the sad howl of the chirp rat, I think: Oh boy! I'm going insane again.
+			--Deep Thoughts, by Jack Handy
+%
+If you're ever stuck in some thick undergrowth, in your underwear, don't stop and think of what other words have "under" in them, because that's probably the first sign of jungle madness.
+			--Deep Thoughts, by Jack Handy
+%
+When this girl at the art museum asked me whom I liked better, Monet or Manet, I said, "I like mayonnaise." She just stared at me, so I said it again, louder. Then she left. I guess she went to try to find some mayonnaise for me.
+			--Deep Thoughts, by Jack Handy
+%
+If I ever get real rich, I hope I'm not real mean to poor people, like I am now.
+			--Deep Thoughts, by Jack Handy
+%
+You know one thing that will really make a woman mad? Just run up and kick her in the butt. (P.S. This also works with men.)
+			--Deep Thoughts, by Jack Handy
+%
+I remember how the other kids used to say that old Mister Swenson was the meanest man in town. But I said I thought he was nice, that he just didn't know how to show it. The meanest man in town, I said, was the mean old guy who lived in the big white house. "THAT'S MISTER SWENSON," they said. Oh, my mistake. 
+			--Deep Thoughts, by Jack Handy
+%
+Whenever you read a good book, it's like the author is right there, in the room, talking to you, which is why I don't like to read good books.
+			--Deep Thoughts, by Jack Handy
+%
+Instead of studying for finals, what about just going to the Bahamas and catching some rays? Maybe you'll flunk, but you might have flunked anyway; that's my point.
+			--Deep Thoughts, by Jack Handy
+%
+Instead of having "answers" on a math test, they should just call them "impressions," and if you got a different "impression," so what, can't we all be brothers?
+			--Deep Thoughts, by Jack Handy
+%
+If you go flying back through time, and you see somebody else flying forward into the future, it's probably best to avoid eye contact.
+			--Deep Thoughts, by Jack Handy
+%
+If they have moving sidewalks in the future, when you get on them, I think you should have to assume sort of a walking shape so as not to frighten the dogs.
+			--Deep Thoughts, by Jack Handy
+%
+You know something that would really make me applaud? A guy gets stuck in quicksand, then sinks, then suddenly comes shooting out, riding on water skis! How do they do that?!
+			--Deep Thoughts, by Jack Handy
+%
+Perhaps, if I am very lucky, the feeble efforts of my lifetime will someday be noticed, and maybe, in some small way, they will be acknowledged as the greatest works of genius ever created by Man.
+			--Deep Thoughts, by Jack Handy
+%
+I'd like to see a nature film where an eagle swoops down and pulls a fish out of a lake, and then maybe he's flying along, low to the ground, and the fish pulls a worm out of the ground. Now that's a documentary!
+			--Deep Thoughts, by Jack Handy
+%
+Instead of a trap door, what about a trap window? The guy looks out it, and if he leans too far, he falls out. Wait. I guess that's like a regular window.
+			--Deep Thoughts, by Jack Handy
+%
+Like jewels in a crown, the precious stones glittered in the queen's round metal hat.
+			--Deep Thoughts, by Jack Handy
+%
+I wish I had a dollar for every time I spent a dollar, because then, yahoo!, I'd have all my money back.
+			--Deep Thoughts, by Jack Handy
+%
+If you ever drop your keys into a river of molten lava, let 'em go, because, man, they're gone.
+			--Deep Thoughts, by Jack Handy
+%
+One thing a computer can do that most humans can't is be sealed up in a cardboard box and sit in a warehouse.
+			--Deep Thoughts, by Jack Handy
+%
+Here's a good thing to do if you go to a party and you don't know anybody: First, take out the garbage. Then go around and collect any extra garbage that people might have, like a crumpled-up napkin, and take that out too. Pretty soon people will want to meet the busy garbage guy.
+			--Deep Thoughts, by Jack Handy
+%
+If you want to be the popular one at a party, here's a good thing to do: Go up to some people who are talking and laughing and say, "Well, technically that's illegal." It might fit in with what somebody just said. And even if it doesn't, so what, I hate this stupid party.
+			--Deep Thoughts, by Jack Handy
+%
+How come the dove gets to be the peace symbol? How about the pillow? It has more feathers than the dove, and it doesn't have that dangerous beak.
+			--Deep Thoughts, by Jack Handy
+%
+Whenever I need to "get away,'' I just get away in my mind. I go to my imaginary spot, where the beach is perfect and the water is perfect and the weather is perfect. The only bad thing there are the flies. They're terrible!
+			--Deep Thoughts, by Jack Handy
+%
+Even though he was an enemy of mine, I had to admit that what he had accomplished was a brilliant piece of strategy. First, he punched me, then he kicked me, then he punched me again.
+			--Deep Thoughts, by Jack Handy
+%
+I can picture in my mind a world without war, a world without hate. And I can picture us attacking that world, because they'd never expect it.
+			--Deep Thoughts, by Jack Handy
+%
+If I was the head of a country during a war and I had to sign a peace treaty, just as I was signing I'd glance over the treaty and then suddenly act surprised. "Wait a minute! I thought WE won!"
+			--Deep Thoughts, by Jack Handy
+%
+If any man says he hates war more than I do, he better have a knife, that's all I have to say.
+			--Deep Thoughts, by Jack Handy
+%
+I remember when I was in the army, we had the toughest drill sergeant in the world. He'd get right up next to your face and yell, and if you didn't have the right answers, mister, you'd be peeling potatoes or changing the latrine. Hey, wait. I wasn't in the army. Then who WAS that guy?!
+			--Deep Thoughts, by Jack Handy
+%
+I think my new thing will be to try to be a real happy guy. I'll just walk around being real happy until some jerk says something stupid to me.
+			--Deep Thoughts, by Jack Handy
+%
+I hope, when they die, cartoon characters have to answer for their sins.
+			--Deep Thoughts, by Jack Handy
+%
+If I come back as an animal in my next lifetime, I hope it's some type of parasite, because this is the part where I take it EASY!
+			--Deep Thoughts, by Jack Handy
+%
+When you die, if you go somewhere where they ask you a bunch of questions about your life and what you learned and all, I think a good way to get out of it is just to say, "No speaka English."
+			--Deep Thoughts, by Jack Handy
+%
+If I come back as a horsefly, I think my favorite thing would be to land on someone's lip. Even if they smash you, ick!, you're all over their lip! 
+			--Deep Thoughts, by Jack Handy
+%
+I think in one of my previous lives I was a mighty king, because I like people to do what I say.
+			--Deep Thoughts, by Jack Handy
+%
+Here's a good trick: Get a job as a judge at the Olympics. Then, if some guy sets a world record, pretend that you didn't see it and go, "Okay, is everybody ready to start now?"
+			--Deep Thoughts, by Jack Handy
+%
+Here's a good joke to do during an earthquake: Straddle a big crack in the ground, and if it opens wider, go "Whoa! Whoa!" and flail your arms around, like you're going to fall in.
+			--Deep Thoughts, by Jack Handy
+%
+If I was a father in a waiting room, and the nurse came out and said, "Congratulations, it's a girl," I think a good gag would be to get real mad and yell, "A girl!? You must have me mixed up with THAT dork!" and point to another father.
+			--Deep Thoughts, by Jack Handy
+%
+If you wear a toupee, why not let your friends try it on for a while? Come on, we're not going to hurt it.
+			--Deep Thoughts, by Jack Handy
+%
+A good way to keep a mob of peasants from killing your monster is when they break into your castle, make them be real quiet, then open a door and there's the monster, sound asleep.
+			--Deep Thoughts, by Jack Handy
+%
+There should be a detective show called "Johnny Monkey," because every week you could have a guy say "I ain't gonna get caught by no MONKEY," but then he would, and I don't think I'd ever get tired of that.
+			--Deep Thoughts, by Jack Handy
+%
+If you're ever selling your house, and some people come by, and a big rat comes out and he's dragging the rattrap because it didn't quite kill him, just tell the people he's your pet and that's a trick you taught him.
+			--Deep Thoughts, by Jack Handy
+%
+I think there probably should be a rule that if you're talking about how many loaves of bread a bullet will go through, it's understood that you mean lengthwise loaves. Otherwise, it makes no sense.
+			--Deep Thoughts, by Jack Handy
+%
+You know what's probably a good thing to hang on your porch in the summertime, to keep mosquitoes away from you and your guests? Just a big bag of blood.
+			--Deep Thoughts, by Jack Handy
+%
+If I lived back in the Wild West days, instead of carrying a six-gun in my holster, I'd carry a soldering iron. That way, if some smart-aleck cowboy said something like, "Hey look. He's carrying a soldering iron!" and started laughing, and everybody else started laughing, I could just say, "That's right, it's a soldering iron. The soldering iron of justice." Then everybody would get real quiet and ashamed, because they made fun of the soldering iron of justice, and I could probably hit them up for a free drink.
+			--Deep Thoughts, by Jack Handy
+%
+If I was being executed by injection, I'd clean up my cell real neat. Then, when they came to get me, I'd say, "Injection? I thought you said inspection'." They'd probably feel real bad, and maybe I could get out of it.
+			--Deep Thoughts, by Jack Handy
+%
+I think a good novel would be where a bunch of men on a ship are looking for a whale. They look and look, but you know what? They never find him. And you know why they never find him? It doesn't say. The book leaves it up to you, the reader, to decide. Then, at the very end, there's a page you can lick and it tastes like Kool-Aid.
+			--Deep Thoughts, by Jack Handy
+%
+I think a good way to get in a movie is to show up where they're making the movie, then stick a big cactus plant onto your buttocks and start yowling and running around. Everyone would think it was funny, and the head movie guy would say, "Hey, let's put him in the movie."
+			--Deep Thoughts, by Jack Handy
+%
+If I had a mine shaft, I don't think I would just abandon it. There's got to be a better way.
+			--Deep Thoughts, by Jack Handy
+%
+Anytime I see something screech across a room and latch onto someone's neck, and the guy screams and tries to get it off, I have to laugh, because what IS that thing?!
+			--Deep Thoughts, by Jack Handy
+%
+I hope that someday we will be able to put away our fears and prejudices and just laugh at people.
+			--Deep Thoughts, by Jack Handy
+%
+Dad always thought laughter was the best medicine, which I guess is why several of us died of tuberculosis.
+			--Deep Thoughts, by Jack Handy
+%
+It takes a big man to cry, but it takes a bigger man to laugh at that man.
+			--Deep Thoughts, by Jack Handy
+%
+When you go ice-skating, try not to swing your arms too much, because that really annoys me.
+			--Deep Thoughts, by Jack Handy
+%
+I think a new, different kind of bowling should be "carpet bowling." It's just like regular bowling, only the lanes are carpet instead of wood. I don't know why we should do this, but my gosh, we've got to try something!
+			--Deep Thoughts, by Jack Handy
+%
+In weightlifting, I don't think sudden, uncontrolled urination should automatically disqualify you.
+			--Deep Thoughts, by Jack Handy
+%
+Do you know what happens when you slice a golf ball in half? Someone gets mad at you. I found this out the hard way.
+			--Deep Thoughts, by Jack Handy
+%
+Some folks say it was a miracle. St. Francis suddenly appeared and knocked the next pitch clean over the fence. Other folks say it was just a lucky swing.
+			--Deep Thoughts, by Jack Handy
+%
+If you're in a boxing match, try not to let the other guy's glove touch your lips, because you don't know where that glove has been.
+			--Deep Thoughts, by Jack Handy
+%
+I hope that after I die, people will say of me: "That guy sure owed me a lot of money.''
+			--Deep Thoughts, by Jack Handy
+%
+It's easy to sit there and say you'd like to have more money. And I guess that's what I like about it. It's easy. Just sitting there, rocking back and forth, wanting that money.
+			--Deep Thoughts, by Jack Handy
+%
+Whenever someone asks me to define love, I usually think for a minute, then I spin around and pin the guy's arm behind his back. NOW who's asking the questions?
+			--Deep Thoughts, by Jack Handy
+%
+Most of the time it was probably real bad being stuck down in a dungeon. But some days, when there was a bad storm outside, you'd look out your little window and think, "Boy, I'm glad I'm not out there."
+			--Deep Thoughts, by Jack Handy
+%
+When I was a child, there were times when we had to entertain ourselves. And usually the best way to do that was to turn on the TV.
+			--Deep Thoughts, by Jack Handy
+%
+If you were a gladiator in olden days, I bet the inefficiency of how the gladiator fights were organized and scheduled would just drive you up a wall.
+			--Deep Thoughts, by Jack Handy
+%
+When the age of the Vikings came to a close, they must have sensed it. Probably, they gathered together one evening, slapped each other on the back and said, "Hey, good job."
+			--Deep Thoughts, by Jack Handy
+%
+During the Middle Ages, probably one of the biggest mistakes was not putting on your armor because you were "just going down to the corner."
+			--Deep Thoughts, by Jack Handy
+%
+If the Vikings were around today, they would probably be amazed at how much glow-in-the-dark stuff we have, and how we take so much of it for granted.
+			--Deep Thoughts, by Jack Handy
+%
+It's funny that pirates were always going around searching for treasure, and they never realized that the real treasure was the fond memories they were creating.
+			--Deep Thoughts, by Jack Handy
+%
+If you lived in the Dark Ages, and you were a catapult operator, I bet the most common question people would ask is, "Can't you make it shoot farther?" No. I'm sorry. That's as far as it shoots.
+			--Deep Thoughts, by Jack Handy
+%
+Is there anything more beautiful than a beautiful, beautiful flamingo, flying across in front of a beautiful sunset? And he's carrying a beautiful rose in his beak, and also he's carrying a very beautiful painting with his feet. And also, you're drunk.
+			--Deep Thoughts, by Jack Handy
+%
+People laugh when I say that I think a jellyfish is one of the most beautiful things in the world. What they don't understand is, I mean a jellyfish with long, blond hair.
+			--Deep Thoughts, by Jack Handy
+%
+I saw on this nature show how the male elk douses himself with urine to smell sweeter to the opposite sex. What a coincidence!
+			--Deep Thoughts, by Jack Handy
+%
+If you get invited to your first orgy, don't just show up nude. That's a common mistake. You have to let nudity "happen."
+			--Deep Thoughts, by Jack Handy
+%
+I don't think God put me on this planet to judge others. I think he put me on this planet to gather specimens and take them back to my home planet.
+			--Deep Thoughts, by Jack Handy
+%
+If aliens from outer space ever come and we show them our civilization and they make fun of it, we should say we were just kidding, that this isn't really our civilization, but a gag we hoped they would like. Then we tell them to come back in twenty years to see our REAL civilization. After that, we start a crash program of coming up with an impressive new civilization. Either that, or just shoot down the aliens as they're waving good-bye.
+			--Deep Thoughts, by Jack Handy
+%
+If Alien was my friend, I'd like to be with him when he went to the dentist. When they started drilling, he'd probably go nuts and start eating everybody. That Alien!
+			--Deep Thoughts, by Jack Handy
+%
+People just naturally assume that dogs would be incapable of working together on some sort of construction project. But what about just a big field full of holes?
+			--Deep Thoughts, by Jack Handy
+%
+Better not take a dog on the space shuttle, because if he sticks his head out when you're coming home, his face might burn up.
+			--Deep Thoughts, by Jack Handy
+%
+I wonder if Dracula ever has ticks.
+			--Deep Thoughts, by Jack Handy
+%
+If there was a terrible storm outside, but somehow this dog lived through the storm, and he showed up at your door when the storm was finally over, I think a good name for him would be Carl.
