@@ -173,4 +173,25 @@ Function Get-UnixDate ($UnixDate) {
 	} else {
    [timezone]::CurrentTimeZone.ToLocalTime(([datetime]'1/1/1970').AddSeconds($UnixDate))
 	}
+
+}
+
+# Reformats the pwsh prompt to do the following:
+#   1. Adds a datetimestamp in dark grey
+#   2. Checks the current working directory and
+#      a. If shorter than 30 characters, adds it to the prompt, in green.
+#      b. If longer than 30 characters, replaces everything up to the current folder with ...
+#  Examples
+#    02-12.09:12|C:\users> cd C:\windows\system32\WindowsPowerShell\
+#    02-12.09:12|...\WindowsPowerShell> $path
+
+Function Prompt {
+    $dt = (get-date -format MM-dd.HH:mm)
+    write-host "$dt|" -ForegroundColor DarkGray -NoNewline
+    $([console]::ForegroundColor = 'Green')
+    If ("$($executionContext.SessionState.Path.CurrentLocation.providerPath)>".Length -le 30) {
+        "$($executionContext.SessionState.Path.CurrentLocation.providerPath)$('>' * ($nestedPromptLevel + 1)) ";
+    } Else {
+        "...\$(Split-Path -Path $executionContext.SessionState.Path.CurrentLocation.providerPath -Leaf)$('>' * ($nestedPromptLevel + 1)) ";
+    } # End If.
 }
