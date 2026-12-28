@@ -195,3 +195,12 @@ Function Prompt {
         "...\$(Split-Path -Path $executionContext.SessionState.Path.CurrentLocation.providerPath -Leaf)$('>' * ($nestedPromptLevel + 1)) ";
     } # End If.
 }
+
+ # Stolen from the fortune command in unix
+    function fortune
+       {
+           [System.IO.File]::ReadAllText('c:\utils\scripts\fortunes\fortune.txt') -replace "`r`n", "`n" -split "`n%`n" | Get-Random
+       }
+# Remove the line below if you do not want fortune to run when PowerShell starts
+
+    fortune; echo ''
